@@ -1,0 +1,2023 @@
+station_id	station_name	actual_trips	expected_trips	gap_pct_k1_3
+2733.03	67 St & Erik Pl	76	130.0	41.5
+2782.02	5 Ave & 67 St	115	163.0	29.3
+2821.05	7 Ave & 62 St	136	196.0	30.8
+2832.03	4 Ave & Shore Road Dr	128	176.0	27.1
+2861.02	57 St & 7 Ave	119	146.0	18.7
+2883.03	3 Ave & Wakeman Pl	100	169.0	40.7
+2898.01	Cortelyou Rd & Stratford Rd	432	526.0	17.8
+2932.03	Wakeman Pl & Ridge Blvd	134	194.0	31.0
+2951.05	55 St & 7 Ave	111	152.0	26.9
+2984.04	Cortelyou Rd & Argyle Rd	266	393.0	32.4
+3000.08	6 Ave & 55 St	100	119.0	16.2
+3007.05	Church Ave & Story St	189	240.0	21.4
+3011.03	59 St & 4 Ave	262	299.0	12.5
+3022.01	Cortelyou Rd & E 19 St	255	356.0	28.3
+3034.02	Matthews Ct & Coney Island Ave	99	167.0	40.7
+3038.08	50 St & 7 Ave	215	286.0	25.0
+3046.03	E 3 St & Church Ave	197	262.0	24.8
+3050.03	55 St & 5 Ave	84	132.0	36.2
+3056.05	12 Ave & 36 St	153	247.0	38.0
+3070.04	E 16 St & Cortelyou Rd	310	416.0	25.6
+3087.01	Cortelyou Rd & E 34 St	84	115.0	27.2
+3090.06	Church Ave & McDonald Ave	291	396.0	26.4
+3093.07	57 St & 4 Ave	101	168.0	40.0
+3113.06	Rugby Rd & Beverley Rd	131	190.0	31.2
+3113.10	Stratford Rd & Beverley Rd	123	168.0	26.7
+3117.05	46 St & 7 Ave	288	333.0	13.6
+3125.09	Ocean Pkwy & Church Ave	339	498.0	31.9
+3129.08	53 St & 5 Ave	91	133.0	31.4
+3132.09	Beverley Rd & Nostrand Ave	208	270.0	22.9
+3135.04	Chester Ave & 12 Ave	92	148.0	38.0
+3138.03	56 St & 2 Ave	126	183.0	31.1
+3140.09	Bedford Ave & Beverley Rd	216	264.0	18.1
+3148.08	E 17 St & Beverley Rd	195	245.0	20.3
+3148.09	E 19 St & Beverley Rd	146	191.0	23.7
+3157.08	Turner Pl & Coney Island Ave	234	316.0	26.0
+3161.02	46 St & 6 Ave	242	273.0	11.3
+3166.03	Albemarle Rd & McDonald Ave	237	356.0	33.5
+3169.07	53 St & 4 Ave	267	341.0	21.7
+3172.01	Tilden Ave & Nostrand Ave	101	126.0	19.5
+3178.02	57 St & 1 Ave	81	124.0	34.5
+3180.02	Beverley Rd & Flatbush Ave	316	399.0	20.7
+3180.09	Albemarle Rd & E 21 St	251	314.0	20.1
+3188.04	Rugby Rd & Albemarle Rd	116	176.0	33.9
+3192.05	7 Ave & 41 St	502	678.0	25.9
+3199.01	Caton Ave & E 7 St	363	398.0	8.8
+3202.06	48 St & 5 Ave	262	336.0	22.1
+3208.07	Dahill Rd & 12 Ave	150	208.0	27.8
+3211.06	53 St & 2 Ave	171	192.0	10.8
+3214.04	Tilden Ave & Lott St	97	132.0	26.8
+3220.01	58 St & Pier 4	100	211.0	52.7
+3223.07	Ocean Ave & Tennis Ct	179	249.0	28.2
+3230.01	Caton Ave & E 10 St	336	419.0	19.8
+3233.02	5 Ave & 44 St	164	245.0	33.1
+3240.15	Fort Hamilton Pkwy & E 5 St	495	639.0	22.5
+3256.04	Bedford Ave & Albemarle Rd	137	196.0	30.2
+3263.01	E 18 St & Church Ave	422	503.0	16.1
+3266.01	7 Ave & 40 St	222	300.0	26.0
+3272.01	E 8 St & Caton Ave	254	322.0	21.1
+3275.03	45 St & 4 Ave	334	430.0	22.3
+3280.04	Fort Hamilton Pkwy & E 2 St	404	528.0	23.5
+3286.07	Rogers Ave & Snyder Ave	113	150.0	24.8
+3294.03	E 21 St & Church Ave	372	476.0	21.9
+3300.04	E 49 St & Church Ave	77	118.0	34.8
+3303.03	Caton Ave & Argyle Rd	295	423.0	30.2
+3306.03	5 Ave & 41 St	420	523.0	19.6
+3312.07	Prospect Ave & Greenwood Ave	325	449.0	27.7
+3335.09	Caton Ave & St. Pauls Pl	333	417.0	20.1
+3344.02	Park Circle & East Dr	770	1396.0	44.8
+3347.03	41 St & 4 Ave	268	330.0	18.7
+3353.04	Greenwood Ave & E 4 St	324	372.0	12.9
+3359.01	Church Ave & Nostrand Ave	229	292.0	21.6
+3359.03	Linden Blvd & Nostrand Ave	174	261.0	33.3
+3368.04	Caton Ave & Bedford Ave	609	813.0	25.1
+3376.02	Parade Pl & Crooke Ave	469	686.0	31.6
+3376.04	Parkside Ave & Parade Pl	358	554.0	35.4
+3379.03	5 Ave & 37 St	281	325.0	13.6
+3382.04	Troy Ave & Linden Blvd	80	100.0	20.0
+3385.06	Prospect Park SW & Greenwood Ave	509	878.0	42.0
+3391.10	E 34 St & Linden Blvd	81	106.0	23.9
+3394.03	McDonald Ave & Vanderbilt St	175	223.0	21.4
+3400.04	Rogers Ave & Lenox Rd	338	402.0	15.9
+3408.05	Ocean Ave & Crooke Ave	384	461.0	16.7
+3420.01	36 St & 4 Ave	604	805.0	25.0
+3423.10	Clarkson Ave & E 40 St	94	129.0	27.0
+3426.02	Prospect Ave & Vanderbilt St	296	369.0	19.7
+3431.02	New York Ave & Lenox Rd	373	457.0	18.3
+3439.03	Bedford Ave & Clarkson Ave	458	597.0	23.3
+3448.02	Parkside Ave & Ocean Ave	1318	2010.0	34.4
+3451.01	34 St & 5 Ave	105	152.0	31.0
+3454.01	Clarkson Ave & Troy Ave	79	108.0	27.1
+3457.03	Prospect Park SW & Vanderbilt St	585	973.0	39.9
+3460.01	2 Ave & 36 St	166	254.0	34.6
+3460.02	36 St & 3 Ave	405	539.0	24.9
+3463.01	Clarkson Ave & E 37 St	232	302.0	23.2
+3472.03	Clarkson Ave & Nostrand Ave	337	425.0	20.6
+3480.04	Parkside Ave & Flatbush Ave	563	681.0	17.4
+3486.02	Clarkson Ave & Utica Ave	115	137.0	16.1
+3492.04	34 St & 4 Ave	184	212.0	13.1
+3495.08	Lenox Rd & E 43 St	95	111.0	14.5
+3498.09	Prospect Park SW & 16 St	687	992.0	30.7
+3504.02	New York Ave & Hawthorne St	141	178.0	20.6
+3507.04	Prospect Park W & 20 St	328	413.0	20.5
+3512.03	Winthrop St & Rogers Ave	333	426.0	21.9
+3515.01	7 Ave & 22 St	301	396.0	23.9
+3520.01	Flatbush Ave & Fenimore St	390	531.0	26.5
+3523.06	29 St & 5 Ave	185	248.0	25.3
+3532.02	2 Ave & 32 St	75	112.0	33.1
+3535.03	Winthrop St & Albany Ave	114	147.0	22.5
+3538.09	11 Ave & Prospect Ave	734	906.0	19.0
+3544.02	Winthrop St & Nostrand Ave	285	372.0	23.3
+3547.04	19 St & 8 Ave	164	230.0	28.8
+3552.09	Bedford Ave & Fenimore St	410	496.0	17.3
+3555.04	24 St & 5 Ave	343	521.0	34.2
+3564.04	30 St & 4 Ave	222	332.0	33.2
+3576.1	Rutland Rd & Brooklyn Ave	172	238.0	27.7
+3579.04	Windsor Pl & Howard Pl	1049	1262.0	16.9
+3585.06	Nostrand Ave & Rutland Rd	326	434.0	24.9
+3588.01	7 Ave & 20 St	492	599.0	17.8
+3593.01	Maple St & Flatbush Ave	454	605.0	24.9
+3593.1	Flatbush Ave & Lincoln Rd	843	1151.0	26.7
+3596.04	4 Ave & 26 St	274	386.0	29.0
+3608.06	Maple St & Albany Ave	230	272.0	15.4
+3611.02	Prospect Park SW & 10 Ave	576	945.0	39.0
+3617.02	Maple St & New York Ave	337	380.0	11.4
+3620.02	Windsor Pl & 8 Ave	510	603.0	15.4
+3625.04	Bedford Ave & Maple St	323	419.0	23.0
+3625.07	Rogers Ave & Lincoln Rd	521	674.0	22.7
+3628.11	6 Ave & 21 St	858	1084.0	20.8
+3633.08	Lincoln Rd & Ocean Ave	1258	1913.0	34.2
+3639.04	Schenectady Ave & Maple St	106	110.0	4.0
+3648.08	Kingston Ave & E New York Ave	359	424.0	15.3
+3651.04	West Drive & Prospect Park West	2679	4015.0	33.3
+3657.06	Sterling St & Nostrand Ave	739	921.0	19.7
+3660.07	7 Ave & 17 St	576	761.0	24.3
+3665.06	Sterling St & Bedford Ave	326	421.0	22.6
+3668.04	21 St & 4 Ave	531	623.0	14.7
+3671.01	E New York Ave & Utica Ave	105	142.0	26.2
+3680.04	E New York Ave & Troy Ave	137	165.0	17.2
+3688.06	Brooklyn Ave & Lefferts Ave	351	424.0	17.1
+3696.05	Rogers Ave & Sterling St	412	477.0	13.6
+3699.07	17 St & 5 Ave	939	1193.0	21.3
+3704.01	Washington Ave & Empire Blvd	433	610.0	29.1
+3704.04	Flatbush Ave & Ocean Ave	624	1214.0	48.6
+3707.01	23 St & 3 Ave	71	119.0	40.1
+3710.07	Lefferts Ave & Schenectady Ave	317	407.0	22.1
+3719.02	Lefferts Ave & Albany Ave	332	389.0	14.6
+3722.04	Prospect Park West & 8 St	1489	2186.0	31.9
+3728.04	Empire Blvd & New York Ave	147	197.0	25.6
+3728.05	New York Ave & Montgomery St	203	245.0	17.1
+3731.11	14 St & 7 Ave	1485	1798.0	17.4
+3736.03	Bedford Ave & Montgomery St	324	418.0	22.5
+3739.06	4 Ave & 17 St	325	438.0	25.7
+3742.11	Carroll St & Rochester Ave	168	267.0	37.2
+3751.05	Crown St & Troy Ave	369	440.0	16.2
+3759.07	Kingston Ave & Montgomery St	440	512.0	14.1
+3762.08	10 St & 7 Ave	1684	2195.0	23.3
+3768.02	Crown St & Rogers Ave	459	562.0	18.3
+3771.06	14 St & 5 Ave	1360	1679.0	19.0
+3776.05	Montgomery St & Franklin Ave	435	527.0	17.5
+3776.10	McKeever Pl & Sullivan Pl	165	237.0	30.4
+3779.02	3 Ave & 17 St	102	162.0	37.2
+3782.03	Carroll St & Utica Ave	254	284.0	10.4
+3791.02	Albany Ave & Carroll St	384	472.0	18.7
+3803.05	6 Ave & 12 St	958	1193.0	19.7
+3803.09	6 Ave & 9 St	1705	2272.0	25.0
+3811.05	16 St & 4 Ave	412	537.0	23.2
+3814.01	Buffalo Ave & E New York Ave	184	321.0	42.6
+3822.08	Schenectady Ave & President St	286	406.0	29.6
+3831.03	Kingston Ave & Carroll St	515	643.0	19.9
+3834.10	6 St & 7 Ave	1418	1733.0	18.2
+3839.02	President St & Nostrand Ave	593	767.0	22.6
+3842.08	10 St & 5 Ave	945	1188.0	20.5
+3845.05	Eastern Pkwy & Ralph Ave	107	132.0	19.0
+3847.04	Carroll St & Franklin Ave	442	545.0	18.9
+3850.03	3 Ave & 14 St	476	556.0	14.4
+3853.02	Eastern Pkwy & Rochester Ave	234	345.0	32.2
+3856.03	Flatbush Ave & Eastern Pkwy	193	424.0	54.4
+3862.07	Eastern Pkwy & Troy Ave	465	589.0	21.1
+3865.05	3 St & Prospect Park West	1727	2871.0	39.8
+3871.02	Eastern Pkwy & Brooklyn Ave	643	736.0	12.7
+3874.01	5 St & 6 Ave	799	997.0	19.8
+3877.04	Pitkin Ave & Grafton St	142	178.0	20.0
+3879.04	Union St & Bedford Ave	950	1208.0	21.3
+3882.01	12 St & 4 Ave	562	760.0	26.0
+3885.06	Buffalo Ave & St John's Pl	95	142.0	33.2
+3887.03	Carroll St & Washington Ave	501	677.0	26.0
+3893.03	Eastern Pkwy & Schenectady Ave	470	611.0	23.1
+3902.06	Eastern Pkwy & Kingston Ave	1585	1830.0	13.4
+3905.15	3 St & 7 Ave	1969	2522.0	21.9
+3911.05	Eastern Pkwy & Nostrand Ave	601	737.0	18.4
+3914.02	7 St & 5 Ave	964	1236.0	22.0
+3917.03	St Johns Pl & Howard Ave	97	115.0	15.5
+3919.07	Eastern Pkwy & Franklin Ave (NE Corner)	1605	2111.0	24.0
+3919.12	Eastern Pkwy & Franklin Ave (SW Corner)	772	962.0	19.7
+3922.02	10 St & 2 Ave	508	676.0	24.9
+3925.03	Sterling Pl & Rochester Ave	132	158.0	16.3
+3928.08	Eastern Pkwy & Washington Ave	933	1560.0	40.2
+3931.09	Bay St & Court St	161	223.0	27.9
+3934.06	Sterling Pl & Schenectady Ave	173	241.0	28.1
+3934.07	Troy Ave & Park Pl	292	350.0	16.6
+3940.04	Sigourney St & Columbia St	342	466.0	26.6
+3943.03	St Johns Pl & Kingston Ave	554	657.0	15.7
+3946.07	1 St & 6 Ave	1063	1282.0	17.1
+3950.03	Park Pl & Thomas S. Boyland St	151	197.0	23.5
+3952.07	Lincoln Pl & Nostrand Ave	789	963.0	18.0
+3955.05	4 Ave & 9 St	1197	1398.0	14.4
+3958.02	Sterling Pl & Ralph Ave	106	119.0	10.7
+3960.01	Lincoln Pl & Classon Ave	844	1083.0	22.1
+3966.01	St Johns Pl & Utica Ave	354	473.0	25.1
+3966.03	Park Pl & Utica Ave	177	265.0	33.2
+3972.08	Henry St & Bay St	279	346.0	19.3
+3975.02	Albany Ave & Park Pl	350	424.0	17.4
+3978.13	Garfield Pl & 8 Ave	1277	1656.0	22.9
+3981.10	Dwight St & Van Dyke St	223	315.0	29.2
+3982.01	Eastern Pkwy & St Marks Ave	98	120.0	18.0
+3984.02	Sterling Pl & New York Ave	997	1149.0	13.2
+3987.06	5 Ave & 3 St	1596	2114.0	24.5
+3991.04	Prospect Pl & Howard Ave	90	105.0	14.4
+3993.03	Sterling Pl & Bedford Ave	1102	1334.0	17.4
+3996.01	7 St & 3 Ave	743	1013.0	26.6
+3999.06	Park Pl & Buffalo Ave	131	170.0	22.7
+4001.09	St Johns Pl & Washington Ave	1107	1602.0	30.9
+4007.01	Schenectady Ave & Prospect Pl	286	384.0	25.5
+4010.01	Plaza St East & Flatbush Ave	1604	3100.0	48.3
+4010.13	Plaza St West & Flatbush Ave	1796	2478.0	27.5
+4010.15	Grand Army Plaza & Plaza St West	1602	2472.0	35.2
+4013.08	Columbia St & Lorraine St	205	253.0	19.0
+4016.03	Kingston Ave & Park Pl	564	672.0	16.1
+4019.06	Carroll St & 6 Ave	1277	1714.0	25.5
+4023.05	Pacific St & Thomas S. Boyland St	66	107.0	38.3
+4025.02	Prospect Pl & Nostrand Ave	968	1122.0	13.7
+4028.03	3 St & 3 Ave	786	1143.0	31.2
+4028.04	4 Ave & 3 St	1015	1316.0	22.9
+4031.05	St Marks Ave & Ralph Ave	116	124.0	6.4
+4033.16	Sterling Pl & Franklin Ave	1461	1948.0	25.0
+4033.18	Sterling Pl & Classon Ave	791	1003.0	21.2
+4039.04	St Marks Ave & Rochester Ave	161	222.0	27.6
+4042.08	Underhill Ave & Lincoln Pl	1348	1815.0	25.7
+4045.01	Clinton St & Centre St	232	310.0	25.2
+4048.03	Bergen St & Troy Ave	195	256.0	23.9
+4051.01	Berkeley Pl & 7 Ave	2755	3486.0	21.0
+4054.06	Dwight St & Dikeman St	197	235.0	16.3
+4055.04	Bergen St & Mother Gaston Blvd	62	101.0	38.9
+4057.04	Brooklyn Ave & Prospect Pl	595	799.0	25.6
+4060.09	Carroll St & 5 Ave	1511	1886.0	19.9
+4064.03	Bergen St & Saratoga Ave	118	128.0	8.0
+4066.15	Bedford Ave & Bergen St	1129	1422.0	20.6
+4072.02	Bergen St & Buffalo Ave	149	190.0	21.5
+4074.14	Classon Ave & St Marks Ave	1247	1531.0	18.6
+4077.04	Smith St & 9 St	1136	1460.0	22.2
+4077.07	Court St & Nelson St	892	1153.0	22.6
+4080.01	Schenectady Ave & Pacific St	277	346.0	20.1
+4083.13	Park Pl & Vanderbilt Ave	223	319.0	30.0
+4086.05	Columbia St & W 9 St	183	230.0	20.5
+4086.06	Henry St & W 9 St	192	214.0	10.2
+4087.01	Van Sinderen Ave & Atlantic Ave	170	201.0	15.3
+4089.01	Bergen St & Kingston Ave	588	728.0	19.3
+4095.03	Van Brunt St & Wolcott St	830	1077.0	22.9
+4095.10	Van Brunt St & Van Dyke St	683	1019.0	33.0
+4096.08	Dean St & Rockaway Ave	73	106.0	30.9
+4098.06	New York Ave & St Marks Ave	781	946.0	17.5
+4101.17	President St & 4 Ave	1044	1337.0	21.9
+4105.01	Pacific St & Ralph Ave	136	168.0	18.9
+4107.05	Franklin Ave & St Marks Ave	1497	1806.0	17.1
+4107.13	Dean St & Franklin Ave	1443	1905.0	24.3
+4110.10	3 St & Hoyt St	662	907.0	27.0
+4113.01	Pacific St & Rochester Ave	86	143.0	40.1
+4116.08	Prospect Pl & Underhill Ave	1005	1263.0	20.5
+4116.09	Washington Ave & Park Pl	1398	1785.0	21.7
+4119.04	Clinton St & 4 Place	1018	1245.0	18.2
+4120.02	Fulton St & Williams Ave	87	145.0	39.8
+4122.03	Pacific St & Troy Ave	332	430.0	22.7
+4125.07	7 Ave & Park Pl	2382	3005.0	20.7
+4125.13	Park Pl & Carlton Ave	412	478.0	13.9
+4128.08	Pioneer St & Richards St	160	234.0	31.7
+4129.10	Herkimer St & Eastern Pkwy	76	114.0	33.1
+4131.03	Brooklyn Ave & Dean St	681	871.0	21.9
+4134.06	Berkeley Pl & 6 Ave	1078	1468.0	26.6
+4137.10	Coffey St & Conover St	411	619.0	33.6
+4137.14	Coffey St & Ferris St	347	656.0	47.1
+4138.04	Thomas S. Boyland St & Fulton St	187	226.0	17.1
+4140.03	Pacific St & Nostrand Ave	972	1255.0	22.5
+4143.04	3 Ave & Carroll St	936	1197.0	21.8
+4146.02	Columbus Pl & Atlantic Ave	155	221.0	30.0
+4148.07	Pacific St & Classon Ave	822	1024.0	19.7
+4151.01	Smith St & 3 St	963	1219.0	21.0
+4154.02	Pacific St & Utica Ave	193	238.0	19.0
+4157.10	Bergen St & Vanderbilt Ave	2643	3535.0	25.2
+4157.15	Prospect Pl & Vanderbilt Ave	1456	2017.0	27.8
+4161.01	Van Sinderen Ave & Truxton St	251	360.0	30.2
+4166.08	Prospect Pl & 6 Ave	1214	1618.0	25.0
+4169.04	Pioneer St & Van Brunt St	654	995.0	34.3
+4170.08	Somers St & Rockaway Ave	221	265.0	16.6
+4172.04	Herkimer St & New York Ave	419	548.0	23.5
+4175.14	Douglass St & 4 Ave	1382	1710.0	19.2
+4175.15	Union St & 4 Ave	1034	1280.0	19.2
+4179.03	Fulton St & Saratoga Ave	154	199.0	22.5
+4181.10	Brevoort Pl & Bedford Ave	694	918.0	24.4
+4184.08	President St & Hoyt St	642	813.0	21.1
+4187.04	Sumpter St & Fulton St	131	147.0	10.8
+4190.06	Grand Ave & Bergen St	1166	1447.0	19.4
+4193.14	1 Pl & Clinton St	1055	1277.0	17.4
+4196.01	Lewis Ave & Fulton St	189	240.0	21.4
+4196.05	Chauncey St & Stuyvesant Ave	751	937.0	19.9
+4199.12	Carlton Ave & Dean St	2348	3059.0	23.3
+4199.13	Carlton Ave & St Marks Ave	601	760.0	20.9
+4202.04	Richards St & Delavan St	294	335.0	12.2
+4203.04	Somers St & Broadway	101	105.0	3.9
+4205.06	Kingston Ave & Herkimer St	584	721.0	19.0
+4208.01	Sterling Pl & 5 Ave	930	1281.0	27.4
+4212.01	MacDougal St & Rockaway Ave	127	168.0	24.6
+4214.03	Macon St & Nostrand Ave	1283	1675.0	23.4
+4214.04	Verona Pl & Fulton St	420	570.0	26.4
+4217.02	Douglass St & 3 Ave	1256	1529.0	17.9
+4217.06	Degraw St & 3 Ave	978	1204.0	18.7
+4220.02	Ralph Ave & Fulton St	395	472.0	16.3
+4222.02	Lefferts Pl & Franklin Ave	1023	1285.0	20.4
+4225.14	Carroll St & Smith St	1744	2285.0	23.7
+4228.02	Fulton St & Utica Ave	729	835.0	12.7
+4228.06	Chauncey St & Malcolm X Blvd	457	622.0	26.6
+4231.04	Underhill Ave & Pacific St	1374	1838.0	25.2
+4237.01	Lewis Ave & Decatur St	327	422.0	22.5
+4237.02	Albany Ave & Fulton St	492	616.0	20.2
+4243.01	Commerce St & Van Brunt St	403	518.0	22.2
+4244.06	Broadway & Furman Ave	144	198.0	27.3
+4246.02	MacDonough St & Marcy Ave	647	926.0	30.2
+4249.01	St Marks Pl & 4 Ave	973	1326.0	26.6
+4253.02	Thomas S. Boyland St & Marion St	287	370.0	22.4
+4255.05	Hancock St & Bedford Ave	1001	1421.0	29.5
+4258.07	Degraw St & Hoyt St	836	1064.0	21.5
+4261.03	Patchen Ave & Bainbridge St	197	306.0	35.7
+4263.12	Fulton St & Irving Pl	1433	1928.0	25.7
+4266.03	Clinton St & Union St	1008	1346.0	25.1
+4278.03	Marcus Garvey Blvd & Macon St	823	1022.0	19.5
+4281.08	Bergen St & Flatbush Ave	1948	2683.0	27.4
+4285.09	Rockaway Ave & Bainbridge St	391	497.0	21.4
+4290.06	Wyckoff St & 3 Ave	848	1022.0	17.0
+4293.05	Chauncey St & Howard Ave	344	438.0	21.4
+4298.05	Degraw St & Smith St	1153	1547.0	25.5
+4301.04	Macon St & Patchen Ave	480	577.0	16.8
+4301.07	MacDonough St & Malcolm X Blvd	405	611.0	33.7
+4307.13	President St & Henry St	854	1083.0	21.1
+4310.06	Macon St & Lewis Ave	634	847.0	25.1
+4317.05	Bushwick Ave & Furman Ave	247	320.0	22.7
+4319.07	Halsey St & Tompkins Ave	1409	1932.0	27.1
+4322.06	Bergen St & 4 Ave	1075	1386.0	22.5
+4325.03	Thomas S. Boyland St & Macon St	184	234.0	21.5
+4327.09	Putnam Ave & Nostrand Ave	868	1115.0	22.1
+4330.09	Hoyt St & Warren St	354	388.0	8.8
+4334.02	Halsey St & Ralph Ave	284	382.0	25.6
+4336.01	Monroe St & Classon Ave	556	794.0	30.0
+4339.01	Butler St & Court St	900	1222.0	26.4
+4342.04	Hancock St & Malcolm X Blvd	552	718.0	23.1
+4345.11	Fulton St & Waverly Ave	1978	2595.0	23.8
+4348.07	Carroll St & Columbia St	1068	1341.0	20.3
+4354.05	S Portland Ave & Hanson Pl	1378	1768.0	22.0
+4354.07	Atlantic Ave & Fort Greene Pl	2097	2618.0	19.9
+4357.01	Moffat St & Bushwick	271	331.0	18.1
+4362.04	Pacific St & Nevins St	957	1246.0	23.2
+4366.01	Halsey St & Broadway	260	350.0	25.7
+4366.10	Decatur St & Saratoga Ave	283	313.0	9.5
+4368.05	Monroe St & Bedford Ave	1732	2110.0	17.9
+4371.01	Warren St & Smith St	1176	1547.0	24.0
+4374.01	Picnic Point	34	207.0	83.6
+4375.02	Jefferson Ave & Patchen Ave	378	499.0	24.3
+4377.04	Cambridge Pl & Gates Ave	1326	1641.0	19.2
+4380.08	Henry St & Degraw St	1183	1490.0	20.6
+4383.06	Hancock St & Stuyvesant Ave	601	712.0	15.5
+4386.05	Fulton St & Clermont Ave	1120	1534.0	27.0
+4386.07	Carlton Ave & Greene Ave	965	1355.0	28.8
+4392.04	Putnam Ave & Throop Ave	1115	1421.0	21.5
+4395.07	Hanson Pl & Ashland Pl	3893	4988.0	22.0
+4399.03	Eldert St & Bushwick Ave	303	376.0	19.4
+4401.04	Marcy Ave & Gates Ave	681	852.0	20.1
+4404.10	Bond St & Bergen St	947	1319.0	28.2
+4408.07	Macon St & Howard Ave	356	511.0	30.3
+4410.02	Franklin Ave & Quincy St	1213	1553.0	21.9
+4413.08	Warren St & Court St	1019	1320.0	22.8
+4416.10	Madison St & Malcolm X Blvd	615	764.0	19.5
+4419.03	Washington Ave & Greene Ave	291	386.0	24.6
+4422.04	Columbia St & Degraw St	820	1074.0	23.7
+4422.05	Columbia St & Kane St	535	741.0	27.8
+4425.02	Lewis Ave & Madison St	813	1017.0	20.1
+4428.02	Cumberland St & Lafayette Ave	1315	1809.0	27.3
+4432.10	Central Ave & Decatur St	268	361.0	25.7
+4434.06	Monroe St & Tompkins Ave	1250	1615.0	22.6
+4437.01	3 Ave & Schermerhorn St	1348	1817.0	25.8
+4437.09	Nevins St & Schermerhorn St	1293	1599.0	19.1
+4440.02	Yankee Ferry Terminal	127	479.0	73.5
+4441.06	Broadway & Hancock St	363	499.0	27.3
+4446.01	Bergen St & Smith St	1851	2433.0	23.9
+4446.03	Pacific St & Smith St	1285	1673.0	23.2
+4446.05	Dean St & Hoyt St	798	1087.0	26.6
+4450.06	Putnam Ave & Ralph Ave	591	707.0	16.4
+4452.03	Lexington Ave & Classon Ave	1327	1642.0	19.2
+4455.10	Congress St & Clinton St	1143	1657.0	31.0
+4455.11	Kane St & Clinton St	1030	1289.0	20.1
+4458.06	Stuyvesant Ave & Gates Ave	393	494.0	20.4
+4461.01	Clermont Ave & Lafayette Ave	1173	1575.0	25.5
+4461.04	DeKalb Ave & Vanderbilt Ave	1804	2523.0	28.5
+4461.07	Waverly Ave & Lafayette Ave	840	1083.0	22.5
+4467.03	Monroe St & Marcus Garvey Blvd	671	881.0	23.8
+4470.09	Lafayette Ave & Ft Greene Pl	2570	3463.0	25.8
+4474.01	Halsey St & Evergreen Ave	264	363.0	27.3
+4476.03	Marcy Ave & Lafayette Ave	774	1212.0	36.1
+4479.06	Bond St & Fulton St	2130	2922.0	27.1
+4479.10	Schermerhorn St & Hoyt St	2530	3155.0	19.8
+4483.10	Broadway & Madison St	658	830.0	20.8
+4485.10	Clifton Pl & Bedford Ave	1103	1469.0	24.9
+4488.08	Court St & State St	1725	2169.0	20.5
+4488.10	Amity St & Court St	89	180.0	50.7
+4491.09	Monroe St & Patchen Ave	519	652.0	20.3
+4494.04	Lafayette Ave & St James Pl	1703	2289.0	25.6
+4497.09	Congress St & Hicks St	564	867.0	35.0
+4500.07	Lexington Ave & Stuyvesant Ave	528	706.0	25.3
+4507.07	Wilson Ave & Moffat St	482	595.0	19.1
+4510.04	Greene Ave & Throop Ave	1128	1353.0	16.6
+4513.06	DeKalb Ave & Hudson Ave	1658	2129.0	22.1
+4513.09	Ashland Pl & Dekalb Ave	970	1329.0	27.0
+4517.03	Jefferson Ave & Evergreen Ave	484	560.0	13.6
+4519.02	Greene Ave & Nostrand Ave	869	1169.0	25.6
+4519.04	Kosciuszko St & Nostrand Ave	812	993.0	18.2
+4522.07	State St & Smith St	1412	1744.0	19.0
+4526.01	Grove St & Broadway	907	1105.0	17.9
+4528.01	DeKalb Ave & Franklin Ave	994	1192.0	16.6
+4528.03	Lafayette Ave & Franklin Ave	714	950.0	24.9
+4531.05	Henry St & Atlantic Ave	1420	1853.0	23.4
+4534.06	Lexington Ave & Patchen Ave	558	688.0	18.9
+4543.07	Lewis Ave & Greene Ave	844	943.0	10.5
+4546.05	Washington Park	1117	1761.0	36.6
+4546.06	DeKalb Ave & S Portland Ave	1235	1971.0	37.3
+4550.05	Central Ave & Covert St	377	486.0	22.4
+4553.04	Kosciuszko St & Tompkins Ave	1085	1291.0	15.9
+4560.01	Madison St & Evergreen Ave	484	569.0	14.9
+4562.02	DeKalb Ave & Bedford Ave	858	1109.0	22.6
+4565.07	Schermerhorn St & Court St	1612	2193.0	26.5
+4568.01	Van Buren St & Broadway	331	494.0	33.0
+4576.11	Lafayette Ave & Stuyvesant Ave	436	554.0	21.3
+4582.08	Knickerbocker Ave & Moffat St	232	328.0	29.2
+4587.02	Willoughby St & Ashland Pl	669	872.0	23.3
+4590.01	Soissons Landing	42	243.0	82.7
+4591.04	Central Ave & Weirfield St	459	534.0	14.0
+4593.05	Marcy Ave & Hart St	880	1080.0	18.5
+4596.05	Duffield St & Willoughby St	1599	2161.0	26.0
+4596.09	Lawrence St & Willoughby St	1945	2407.0	19.2
+4600.09	Bushwick Ave & Linden St	712	872.0	18.4
+4605.04	Clinton St & Joralemon St	1909	2577.0	25.9
+4608.01	Broadway & Kosciuszko St	523	663.0	21.2
+4611.03	Willoughby Ave & Hall St	2220	2617.0	15.2
+4614.04	Atlantic Ave & Furman St	1590	2806.0	43.3
+4615.01	Wyckoff Ave & Cooper Ave	224	321.0	30.3
+4617.01	Lewis Ave & Kosciuszko St	641	753.0	14.8
+4620.02	Adelphi St & Myrtle Ave	2112	2526.0	16.4
+4623.02	Knickerbocker Ave & Halsey St	303	446.0	32.1
+4625.01	Pulaski St & Throop Ave	1137	1260.0	9.8
+4628.05	Willoughby St & Fleet St	1986	2421.0	18.0
+4628.07	Myrtle Ave & Fleet Pl	1101	1411.0	22.0
+4631.02	Soissons Landing	144	385.0	62.6
+4632.10	Central Ave & Woodbine St	671	842.0	20.3
+4634.02	Willoughby Ave & Walworth St	631	848.0	25.6
+4637.06	Fulton St & Adams St	2344	3029.0	22.6
+4640.01	Bushwick Ave & Harman St	682	905.0	24.6
+4645.04	Henry St & Remsen St	760	1137.0	33.2
+4648.03	Malcolm X Blvd & DeKalb Ave	451	564.0	20.0
+4651.02	Clinton Ave & Myrtle Ave	2420	2879.0	16.0
+4654.01	Norman St & Wyckoff Ave	627	773.0	18.8
+4656.03	Pulaski St & Marcus Garvey Blvd	701	811.0	13.6
+4659.02	Myrtle Ave & St Edwards St	677	1009.0	32.9
+4663.02	Knickerbocker Ave & Hancock St	419	558.0	24.9
+4663.06	Putnam Ave & Knickerbocker Ave	439	566.0	22.5
+4665.02	Willoughby Ave & Tompkins Ave	772	1012.0	23.7
+4668.08	Johnson St & Gold St	982	1236.0	20.5
+4672.01	Menahan St & Central Ave	475	578.0	17.8
+4677.01	Cadman Plaza E & Tillary St	822	1297.0	36.6
+4677.06	Montague St & Clinton St	1849	2466.0	25.0
+4680.05	Bushwick Ave & Dekalb Ave	581	732.0	20.6
+4683.02	Emerson Pl & Myrtle Ave	1971	2529.0	22.1
+4687.03	Cypress Ave & St Felix Ave	90	111.0	18.9
+4689.03	Suydam St & Broadway	788	1013.0	22.2
+4689.08	Stuyvesant Ave & Hart St	561	743.0	24.5
+4692.01	Clermont Ave & Park Ave	851	1013.0	16.0
+4695.04	Irving Ave & Halsey St	428	610.0	29.8
+4697.01	Throop Ave & Myrtle Ave	592	724.0	18.2
+4700.06	Park Ave & St Edwards St	407	442.0	7.9
+4707.03	Myrtle Ave & Marcy Ave	651	788.0	17.3
+4707.04	Nostrand Ave & Myrtle Ave	505	644.0	21.5
+4710.06	Jay St & Tech Pl	1362	1988.0	31.5
+4713.01	Central Ave & Himrod St	559	708.0	21.0
+4715.01	Franklin Ave & Myrtle Ave	540	661.0	18.2
+4718.08	Pierrepont St & Monroe Pl	846	1104.0	23.4
+4718.11	Montague St & Hicks St	1575	2105.0	25.2
+4719.04	St Felix Ave & 61 St	297	322.0	7.9
+4721.01	Cedar St & Evergreen Ave	447	574.0	22.1
+4724.03	Washington Ave & Park Ave	1598	2060.0	22.4
+4727.06	Summerfield St & Cypress Ave	180	208.0	13.3
+4729.01	Myrtle Ave & Lewis Ave	1217	1442.0	15.6
+4732.04	Carlton Ave & Park Ave	822	966.0	14.9
+4732.08	Carlton Ave & Flushing Ave	822	997.0	17.6
+4735.03	Putnam Ave & Wyckoff Ave	430	546.0	21.2
+4735.16	Hancock St & Wyckoff Ave	369	474.0	22.2
+4743.04	Linden St & Knickerbocker Ave	289	340.0	15.0
+4748.07	Clinton St & Tillary St	1130	1536.0	26.4
+4751.01	Cedar St & Myrtle Ave	595	734.0	19.0
+4756.04	Brooklyn Bridge Park - Pier 2	731	1476.0	50.5
+4759.02	Willoughby Ave & Myrtle Ave	1169	1418.0	17.6
+4762.04	Clinton Ave & Flushing Ave	515	769.0	33.0
+4762.05	Flushing Ave & Vanderbilt Ave	1643	2175.0	24.4
+4765.07	Cypress Ave & George St	150	216.0	30.6
+4768.02	Park Ave & Marcus Garvey Blvd	734	877.0	16.3
+4771.07	N Portland Ave & Flushing Ave	474	638.0	25.7
+4775.01	Irving Ave & Palmetto St	422	531.0	20.5
+4778.03	Park Ave & Marcy Ave	190	234.0	18.8
+4781.03	Concord St & Bridge St	804	996.0	19.3
+4781.05	Nassau St & Duffield St	823	1161.0	29.1
+4784.02	Greene Ave & Myrtle Ave	571	739.0	22.7
+4789.03	Clark St & Henry St	2435	3099.0	21.4
+4792.03	Central Ave & Starr St	898	1108.0	19.0
+4798.02	Forest Ave & Summerfield St	195	252.0	22.6
+4798.10	Stephen St & Seneca Ave	118	130.0	9.1
+4801.04	Melrose St & Broadway	1233	1614.0	23.6
+4801.10	Arion Pl & Broadway	81	115.0	29.5
+4804.02	Dock 72 Way & Market St	937	1077.0	13.0
+4807.02	Madison St & Cypress Ave	398	506.0	21.4
+4812.02	Nassau St & Navy St	714	1008.0	29.2
+4812.04	Sands St Gate	1024	1341.0	23.7
+4816.02	Myrtle Ave & Linden St	195	289.0	32.5
+4816.05	Myrtle Ave & Grove St	284	367.0	22.6
+4818.02	Nostrand Ave & Flushing Ave	294	381.0	22.7
+4818.03	Union Ave & Wallabout St	344	459.0	25.1
+4821.03	Sands St & Jay St	1229	1624.0	24.3
+4821.06	Cadman Plaza E & Red Cross Pl	736	1114.0	33.9
+4821.10	Adams St & Prospect St	678	1007.0	32.7
+4824.03	Stockholm St & Wilson Ave	882	1117.0	21.0
+4826.04	Wallabout St & Kent Ave	394	536.0	26.5
+4829.01	Columbia Heights & Cranberry St	616	967.0	36.3
+4830.02	61 St & 60 Ln	258	253.0	-1.8
+4832.07	Central Ave & Melrose St	530	729.0	27.3
+4837.03	Centre St & Seneca Ave	282	345.0	18.3
+4840.06	Beaver St & Fayette St	862	1060.0	18.7
+4843.01	5 St & Market St	526	657.0	20.0
+4846.01	South St & Whitehall St	1170	1667.0	29.8
+4847.03	Wyckoff Ave & Gates Ave	1496	1790.0	16.4
+4850.04	Tompkins Ave & Hopkins St	486	608.0	20.0
+4853.06	Bridge St & York St	561	744.0	24.6
+4856.05	Irving Ave & Harman St	634	841.0	24.6
+4861.05	Henry St & Middagh St	756	1022.0	26.1
+4862.04	Myrtle Ave & 65 St	225	289.0	22.3
+4862.07	Cooper Ave & 65 Pl	138	166.0	16.7
+4864.09	Wilson Ave & Troutman St	964	1216.0	20.7
+4871.02	71 Ave & Myrtle Ave	373	484.0	23.0
+4873.08	Evergreen Ave & Noll St	807	1056.0	23.6
+4880.11	Madison St & Seneca Ave	321	380.0	15.6
+4883.03	Broadway & Whipple St	920	1224.0	24.8
+4889.06	Bus Slip & State St	671	1336.0	49.8
+4890.11	Menahan St & Wyckoff Ave	402	502.0	19.9
+4892.02	Lorimer St & Harrison Ave	76	119.0	36.2
+4895.03	Front St & Jay St	1268	1752.0	27.6
+4895.09	Jay St & York St	2084	2732.0	23.7
+4895.15	Pearl St & York St	518	666.0	22.2
+4898.02	Irving Ave & DeKalb Ave	703	909.0	22.6
+4903.08	Old Fulton St	1002	1935.0	48.2
+4903.09	Dock St & Front St	619	1040.0	40.5
+4906.07	George St & Wilson Ave	557	803.0	30.6
+4912.10	Catalpa Ave & Woodward Ave	561	800.0	29.9
+4914.03	Bushwick Ave & Forrest St	722	908.0	20.5
+4920.13	South St & Broad St	210	274.0	23.3
+4921.04	Cypress Ave & Palmetto St	221	314.0	29.6
+4927.04	Front St & Gold St	1073	1445.0	25.7
+4931.05	Wyckoff Ave & Stanhope St	1317	1652.0	20.3
+4933.03	Marcy Ave & Lynch St	60	103.0	41.9
+4933.04	Marcy Ave & Rutledge St	102	117.0	13.2
+4936.01	Front St & Washington St	1449	2229.0	35.0
+4936.21	Main St & Plymouth St	1212	2079.0	41.7
+4939.07	Suydam St & Knickerbocker Ave	967	1459.0	33.7
+4945.06	Fresh Pond Rd & 69 Ave	276	360.0	23.3
+4947.04	Central Ave & Flushing Ave	454	600.0	24.4
+4953.04	South St & Gouverneur Ln	1164	1757.0	33.7
+4953.08	Front St & Pine St	657	926.0	29.1
+4954.07	Madison St & Woodward Ave	315	441.0	28.6
+4956.02	Humboldt St & Varet St	181	240.0	24.4
+4956.09	Seigel St & Humboldt St	190	215.0	11.5
+4962.01	Broadway & Battery Pl	1070	1481.0	27.7
+4962.08	Broad St & Bridge St	923	1414.0	34.7
+4962.09	Pearl St & Whitehall St	384	567.0	32.3
+4963.13	Menahan St & Seneca Ave	417	514.0	18.8
+4965.01	Lorimer St & Broadway	549	657.0	16.4
+4968.03	Bridge St & Front St	1721	2197.0	21.7
+4971.01	Hart St & Wyckoff Ave	477	647.0	26.3
+4977.03	65 St & Otto Rd	156	184.0	15.3
+4979.07	Knickerbocker Ave & George St	582	775.0	24.9
+4982.02	Taylor St & Bedford Ave	304	341.0	10.9
+4985.09	60 Pl & 67 Ave	122	165.0	26.2
+4987.06	White St & Moore St	569	844.0	32.6
+4990.02	Railroad Ave & Kay Ave	92	124.0	25.6
+4993.02	Pearl St & Hanover Square	1396	1878.0	25.7
+4993.13	Old Slip & South St	637	1155.0	44.9
+4993.15	Water St & Gouverneur Ln	653	912.0	28.4
+4994.10	Onderdonk Ave & Gates Ave	455	590.0	22.9
+4996.08	McKibbin St & Manhattan Ave	1085	1380.0	21.4
+5001.08	Little West St & 1 Pl	1717	2621.0	34.5
+5002.09	Harman St & Seneca Ave	467	576.0	18.9
+5004.02	Boerum St & Broadway	863	1082.0	20.3
+5010.02	Willoughby Ave & Wyckoff Ave	1113	1454.0	23.5
+5018.06	Knickerbocker Ave & Thames St	589	817.0	28.0
+5021.05	Kent Ave & Division Ave	968	1421.0	31.9
+5024.10	Water St & Fletcher St	1813	2627.0	31.0
+5025.02	Madison St & Forest Ave	329	446.0	26.2
+5027.02	Bushwick Ave & McKibbin St	523	661.0	20.9
+5033.01	Broadway & Morris St	1580	2096.0	24.6
+5034.03	Menahan St & Onderdonk Ave	472	576.0	18.0
+5036.06	Leonard St & Boerum St	662	965.0	31.4
+5043.06	Suydam St & St Nicholas Ave	224	376.0	40.5
+5045.05	Division Ave & Hooper St	846	981.0	13.8
+5051.01	Wyckoff Ave & Jefferson St	941	1320.0	28.7
+5051.02	Irving Ave & Jefferson St	691	934.0	26.1
+5053.01	Lee Ave & Taylor St	150	196.0	23.3
+5057.07	67 Ave & Fresh Pond Rd	286	339.0	15.6
+5057.09	64 St & Woodbine St	210	247.0	15.0
+5059.02	McKibbin St & Bogart St	1027	1409.0	27.1
+5065.10	Maiden Ln & Pearl St	1165	1532.0	24.0
+5065.12	William St & Pine St	1281	1766.0	27.5
+5065.14	Cliff St & Fulton St	1846	2633.0	29.9
+5066.03	Fairview Ave & Linden St	361	423.0	14.6
+5068.02	Montrose Ave & Bushwick Ave	2018	2722.0	25.9
+5073.07	Greenwich St & Rector St	997	1424.0	30.0
+5074.08	Woodward Ave & Harman St	347	421.0	17.6
+5076.04	Scholes St & Lorimer St	1074	1447.0	25.8
+5082.08	Jefferson St & Cypress Ave	675	935.0	27.8
+5084.03	Division Ave & Marcy Ave	333	404.0	17.6
+5090.06	Harrison Pl & Porter Ave	349	463.0	24.6
+5093.01	Bedford Ave & S 9 St	598	750.0	20.3
+5096.12	Peck Slip & South St	1282	1857.0	30.9
+5097.02	60 Pl & Linden St	206	245.0	16.0
+5099.02	Waterbury St & Stagg St	749	933.0	19.7
+5099.03	White St & Johnson Ave	226	340.0	33.6
+5105.01	Liberty St & Broadway	2125	2859.0	25.7
+5105.09	Liberty St & Nassau St	891	1180.0	24.5
+5106.04	Greene Ave & Grandview Ave	342	416.0	17.8
+5108.01	Scholes St & Manhattan Ave	1707	2357.0	27.6
+5114.06	West Thames St	1603	2261.0	29.1
+5114.08	South End Ave & Albany St	1922	2618.0	26.6
+5115.01	Onderdonk Ave & Dekalb Ave	389	497.0	21.7
+5115.05	Willoughby Ave & Onderdonk Ave	387	522.0	25.9
+5117.05	Stagg St & Union Ave	1543	1950.0	20.9
+5123.07	Stewart Ave & Johnson Ave	335	442.0	24.2
+5125.03	S 5 Pl & S 5 St	1558	2409.0	35.3
+5125.07	Broadway & Roebling St	1345	1663.0	19.1
+5128.04	Catherine St & Monroe St	1181	1385.0	14.7
+5129.01	Palmetto St & Traffic Ave	80	110.0	27.2
+5134.09	Broadway & Kent Ave	2739	3547.0	22.8
+5137.10	Spruce St & Nassau St	1633	2191.0	25.5
+5137.11	Fulton St & William St	2299	2954.0	22.2
+5137.12	Gold St & Frankfort St	639	871.0	26.7
+5138.03	60 Pl & Bleecker St	149	176.0	15.5
+5140.06	Bushwick Ave & Stagg St	355	494.0	28.1
+5145.02	Albany St & Greenwich St	1212	1575.0	23.1
+5146.03	Stanhope St & Fairview Ave	423	516.0	18.0
+5148.03	Leonard St & Maujer St	1379	1808.0	23.7
+5156.05	S 4 St & Rodney St	1672	2132.0	21.6
+5159.04	Pike St & Monroe St	1056	1361.0	22.4
+5159.07	South St & Pike St	1059	1372.0	22.8
+5160.01	Metropolitan Ave & 65 Ln	127	139.0	8.4
+5164.05	Broadway & Berry St	2019	2558.0	21.1
+5167.06	St James Pl & Pearl St	713	922.0	22.7
+5168.04	Grove St & Fresh Pond Rd	253	311.0	18.6
+5170.01	Stagg St & Morgan Ave	474	593.0	20.1
+5175.08	Fulton St & Broadway	2063	2673.0	22.8
+5176.04	Bleecker St & Forest Ave	263	319.0	17.6
+5178.06	Graham Ave & Grand St	1582	2145.0	26.2
+5181.04	Cherry St	925	1220.0	24.2
+5184.08	West St & Liberty St	3450	5110.0	32.5
+5187.03	Hope St & Union Ave	2340	3244.0	27.9
+5190.07	Madison St & Clinton St	994	1108.0	10.3
+5190.09	Clinton St & Cherry St	1598	2007.0	20.4
+5195.06	S 4 St & Roebling St	2144	3196.0	32.9
+5198.04	Market St & Cherry St	1066	1358.0	21.5
+5199.01	65 Ln & Metropolitan Ave	90	117.0	23.3
+5204.05	S 4 St & Wythe Ave	3556	4989.0	28.7
+5207.01	Centre St & Chambers St	2449	3497.0	30.0
+5210.01	Powers St & Olive St	713	960.0	25.8
+5216.04	Barclay St & Church St	589	817.0	27.9
+5216.06	Vesey St & Church St	2043	2911.0	29.8
+5216.07	Vesey St & Greenwich St	2052	3000.0	31.6
+5217.03	Amory Ct & Metropolitan Ave	293	354.0	17.3
+5219.05	Manhattan Ave & Devoe St	1102	1549.0	28.9
+5225.02	Flushing Ave & Woodward Ave	399	520.0	23.3
+5225.04	Metropolitan Ave & Flushing Ave	223	294.0	24.2
+5230.02	Rutgers St & Henry St	1415	1735.0	18.4
+5235.05	S 3 St & Bedford Ave	2662	3861.0	31.1
+5235.10	Driggs Ave & S 2 St	1938	2550.0	24.0
+5238.05	St James Pl & Oliver St	1897	2390.0	20.6
+5241.02	Metropolitan Ave & Vandervoort Ave	131	182.0	28.0
+5247.10	Reade St & Broadway	1316	1764.0	25.4
+5248.05	Eliot Ave & 60 Ln	103	118.0	12.7
+5250.05	Bushwick Ave & Powers St	1306	1695.0	23.0
+5257.01	53 St & Flushing Ave	334	412.0	18.9
+5259.06	Devoe St & Lorimer St	1703	2225.0	23.5
+5262.09	Madison St & Montgomery St	1067	1467.0	27.2
+5267.08	Grand St & Havemeyer St	1936	2603.0	25.6
+5267.09	Roebling St & N 4 St	2106	2954.0	28.7
+5270.05	Pike St & E Broadway	1513	1940.0	22.0
+5270.07	Forsyth St & Canal St	1985	2801.0	29.1
+5270.09	Market St & Henry St	2230	2810.0	20.6
+5273.01	Metropolitan Ave & Stewart Ave	208	309.0	32.6
+5276.04	S 2 St & Kent Ave	3682	5109.0	27.9
+5279.03	Centre St & Worth St	1768	2497.0	29.2
+5280.03	Fresh Pond Rd & Eliot Ave	181	225.0	19.6
+5282.02	Devoe St & Morgan Ave	608	742.0	18.0
+5288.08	Park Pl & Church St	1275	1681.0	24.2
+5288.09	Warren St & W Broadway	1757	2477.0	29.1
+5288.12	Murray St & Greenwich St	1786	2340.0	23.7
+5289.05	56 St & Arnold Ave	75	147.0	49.0
+5291.05	Graham Ave & Conselyea St	2669	3501.0	23.8
+5294.04	Henry St & Grand St	3613	4493.0	19.6
+5297.02	Vesey Pl & River Terrace	3757	5077.0	26.0
+5300.05	Metropolitan Ave & Meeker Ave	2061	2806.0	26.6
+5300.06	Union Ave & Jackson St	913	1320.0	30.8
+5303.06	Clinton St & Grand St	4036	4891.0	17.5
+5303.06_	Clinton St & Grand St	436	623.0	30.0
+5303.08	Canal St & Rutgers St	4072	5665.0	28.1
+5308.04	Metropolitan Ave & Bedford Ave	4007	5365.0	25.3
+5311.08	Division St & Bowery	1889	2559.0	26.2
+5323.06	Sharon St & Olive St	686	1013.0	32.3
+5326.06	Stanton St & Mangin St	957	1176.0	18.6
+5329.03	West St & Chambers St	5263	8440.0	37.6
+5329.08	Murray St & West St	1521	2026.0	24.9
+5332.10	Jackson St & Leonard St	683	938.0	27.2
+5335.03	Bialystoker Pl & Delancey St	1186	1582.0	25.1
+5335.07	Grand St & Samuel Dickstein Plaza	2300	2664.0	13.7
+5340.01	N 7 St & Driggs Ave	4549	5589.0	18.6
+5343.10	Allen St & Hester St	2697	3632.0	25.7
+5343.11	Orchard St & Grand St	3255	4355.0	25.3
+5348.02	Wythe Ave & Metropolitan Ave	2157	2742.0	21.3
+5348.06	Kent Ave & N 3 St	538	807.0	33.3
+5351.03	Bayard St & Baxter St	1997	2740.0	27.1
+5351.07	Walker St & Baxter St	2160	2801.0	22.9
+5354.01	Morgan Ave & Maspeth Ave	215	412.0	47.8
+5359.10	Hudson St & Reade St	1912	2424.0	21.1
+5359.11	Leonard St & Church St	1740	2079.0	16.3
+5359.12	Duane St & Hudson St	1290	1729.0	25.4
+5359.13	Church St & Worth St	1226	1650.0	25.7
+5360.02	60 St & 60 Rd	114	152.0	24.8
+5362.08	Withers St & Kingsland Ave	407	543.0	25.1
+5365.02	Columbia St & Rivington St	1394	1718.0	18.8
+5368.03	River Ter & Warren St	1514	2476.0	38.9
+5369.01	Grand Ave & 55 St	112	158.0	29.3
+5371.07	Frost St & Meeker Ave	1215	1615.0	24.8
+5374.01	Norfolk St & Broome St	4844	6559.0	26.2
+5379.09	Berry St & N 8 St	2497	3458.0	27.8
+5379.10	N 6 St & Bedford Ave	3736	5111.0	26.9
+5382.06	Grand St & Elizabeth St	4076	5373.0	24.1
+5382.07	Forsyth St & Grand St	3652	4819.0	24.2
+5388.01	Kent Ave & Grand St	2427	3806.0	36.2
+5391.06	Lispenard St & Broadway	2052	2716.0	24.5
+5400.05	Harrison St & Hudson St	948	1337.0	29.1
+5403.04	Graham Ave & Withers St	1140	1605.0	29.0
+5403.05	Graham Ave & Herbert St	691	899.0	23.2
+5406.02	Rivington St & Ridge St	2567	3151.0	18.5
+5406.04	Pitt St & Stanton St	744	935.0	20.5
+5409.02	Page Pl & Grand Ave	101	123.0	18.2
+5411.07	Union Ave & N 12 St	1609	2552.0	37.0
+5411.08	Driggs Ave & N 9 St	2224	3017.0	26.3
+5414.06	Allen St & Rivington St	3494	4507.0	22.5
+5414.07	Delancey St & Eldridge St	1163	1576.0	26.2
+5419.04	N 5 St & Wythe Ave	2086	3005.0	30.6
+5422.04	Howard St & Lafayette St	2018	2565.0	21.3
+5422.09	Lafayette St & Grand St	2380	3324.0	28.4
+5430.08	Franklin St & W Broadway	1388	1836.0	24.4
+5430.10	6 Ave & Walker St	1592	1999.0	20.3
+5433.03	Richardson St & N Henry St	886	1182.0	25.0
+5433.04	Frost St & Debevoise Ave	186	289.0	35.7
+5436.09	Ave D & E 3 St	1864	2139.0	12.8
+5436.11	E Houston St & Columbia St	1416	1745.0	18.9
+5442.05	Bayard St & Leonard St	1177	1736.0	32.2
+5442.09	Manhattan Ave & Leonard St	794	1075.0	26.2
+5445.02	Suffolk St & Stanton St	3607	4423.0	18.5
+5445.07	Stanton St & Norfolk St	2670	3430.0	22.2
+5450.01	N 10 St & Berry St	1703	2406.0	29.2
+5450.04	N 12 St & Bedford Ave	1996	2941.0	32.1
+5453.01	Rivington St & Chrystie St	2130	2818.0	24.4
+5453.05	Forsyth St & Broome St	1558	2007.0	22.4
+5453.06	Kenmare St & Elizabeth St	2269	3182.0	28.7
+5458.02	N 5 St & Northside Piers	2043	3011.0	32.1
+5470.10	Greenwich St & Hubert St	1377	1794.0	23.2
+5470.12	North Moore St & Greenwich St	2676	3629.0	26.3
+5470.13	Hudson St & N Moore St	1188	1563.0	24.0
+5473.03	Engert Ave & McGuinness Blvd	724	935.0	22.6
+5473.06	Monitor St & Meeker Ave	565	672.0	15.9
+5476.03	E 2 St & Ave C	2926	3448.0	15.1
+5481.04	Driggs Ave & Lorimer St	1474	2158.0	31.7
+5484.09	Allen St & Stanton St	3052	4029.0	24.2
+5489.03	Kent Ave & N 7 St	2382	3773.0	36.9
+5489.04	N 11 St & Kent Ave	711	1085.0	34.5
+5489.06	N 9 St & Wythe Ave	1158	1632.0	29.0
+5492.05	Cleveland Pl & Spring St	4871	6689.0	27.2
+5500.02	Grand St & Greene St	2017	2741.0	26.4
+5500.07	6 Ave & Canal St	584	850.0	31.3
+5503.01	Morgan Ave & Lombardy St	605	776.0	22.1
+5506.10	Ave D & E 8 St	1221	1379.0	11.4
+5506.14	E 6 St & Ave D	2001	2547.0	21.4
+5509.02	Washington St & Laight St	1123	1785.0	37.1
+5515.02	E 2 St & Ave B	3402	4187.0	18.7
+5515.08	E 4 St & Ave B	2020	2514.0	19.6
+5520.09	N 15 St & Wythe Ave	1088	1652.0	34.1
+5523.02	Stanton St & Chrystie St	2382	3359.0	29.1
+5532.01	Mercer St & Spring St	1953	2663.0	26.7
+5539.06	Laight St & Hudson St	661	853.0	22.5
+5539.08	Varick St & Watts St	179	277.0	35.4
+5542.04	Driggs Ave & N Henry St	1963	2436.0	19.4
+5545.01	E 7 St & Ave C	2926	3393.0	13.8
+5545.04	E 5 St & Ave C	1963	2223.0	11.7
+5550.05	Bedford Ave & Nassau Ave	1904	2836.0	32.9
+5550.09	Leonard St & Nassau Ave	1660	2172.0	23.6
+5553.03	E 3 St & 1 Ave	2031	2570.0	21.0
+5553.10	E 2 St & Ave A	2986	3653.0	18.3
+5558.04	Wythe Ave & N 13 St	1294	1702.0	24.0
+5561.04	Mott St & Prince St	3170	4288.0	26.1
+5561.06	Lafayette St & Jersey St	3880	5184.0	25.2
+5569.06	W Broadway & Spring St	2012	2865.0	29.8
+5569.07	W Broadway & Watts St	1718	2406.0	28.6
+5570.04	Grand Ave & Remsen Pl	172	206.0	16.6
+5572.07	Van Dam St & Meeker Ave	389	499.0	22.0
+5575.08	Ave D & E 12 St	516	636.0	18.9
+5575.13	Ave D & E 10 St	734	824.0	10.9
+5578.02	Watts St & Greenwich St	1851	2437.0	24.1
+5579.04	55 Dr & Maurice Ave	171	223.0	23.4
+5581.01	Nassau Ave & Russell St	1534	2046.0	25.0
+5584.04	E 6 St & Ave B	2259	2703.0	16.4
+5584.05	E 7 St & Ave B	2555	3185.0	19.8
+5593.01	E 1 St & 1 Ave	4032	5271.0	23.5
+5593.02	E 2 St & 2 Ave	1649	2226.0	25.9
+5593.04	E 4 St & 2 Ave	2610	3362.0	22.4
+5602.06	Greene St & Prince St	1842	2524.0	27.0
+5610.09	6 Ave & Broome St	2635	3622.0	27.2
+5613.04	Kingsland Ave & Nassau Ave	1593	1942.0	18.0
+5616.01	E 9 St & Ave C	1983	2532.0	21.7
+5616.08	E 12 St & Ave C	1636	1929.0	15.2
+5623.03	Nassau Ave & Newell St	1665	2331.0	28.6
+5626.06	E 5 St & Ave A	2781	3306.0	15.9
+5626.07	E 7 St & Ave A	3515	4462.0	21.2
+5626.13	St Marks Pl & 1 Ave	3318	4098.0	19.0
+5626.15	1 Ave & E 6 St	3301	4263.0	22.6
+5633.04	Banker St & Meserole Ave	1231	1656.0	25.7
+5636.11	Great Jones St	3414	4527.0	24.6
+5636.13	E 1 St & Bowery	2392	3207.0	25.4
+5644.05	W Broadway & W Houston St	1461	2023.0	27.8
+5653.12	Spring St & Hudson St	2625	3517.0	25.4
+5656.03	N Henry St & Norman Ave	754	897.0	15.9
+5659.05	E 10 St & Ave A	2945	4226.0	30.3
+5659.11	E 11 St & Ave B	2685	3163.0	15.1
+5666.04	Meserole Ave & Manhattan Ave	1916	2443.0	21.6
+5666.11	Norman Ave & Leonard St	1629	2171.0	25.0
+5669.10	St Marks Pl & 2 Ave	2937	3779.0	22.3
+5669.12	E 6 St & 2 Ave	2153	2712.0	20.6
+5676.04	Calyer St & West St	2253	2708.0	16.8
+5679.05	Mercer St & Bleecker St	2994	3811.0	21.4
+5679.08	Bleecker St & Crosby St	3789	5296.0	28.4
+5687.04	MacDougal St & Prince St	3039	4246.0	28.4
+5687.11	King St & Varick St	2141	2762.0	22.5
+5696.03	Pier 40 - Hudson River Park	2603	4357.0	40.3
+5703.13	Ave A & E 11 St	2913	3745.0	22.2
+5709.04	Lorimer St & Calyer St	1018	1338.0	23.9
+5712.03	Cooper Square & Astor Pl	3736	4506.0	17.1
+5712.12	E 5 St & Cooper Sq	2329	3115.0	25.2
+5721.01	Sullivan St & Washington Sq	2716	3635.0	25.3
+5721.07	Thompson St & Bleecker St	2789	3777.0	26.1
+5721.14	LaGuardia Pl & W 3 St	2629	3583.0	26.6
+5730.08	Greenwich St & W Houston St	2706	3775.0	28.3
+5736.09	E 14 St & Ave B	2127	2668.0	20.3
+5743.02	Calyer St & Jewel St	707	984.0	28.1
+5746.02	E 10 St & 2 Ave	2968	3745.0	20.7
+5746.14	E 11 St & 1 Ave	3269	4120.0	20.7
+5752.07	Milton St & Franklin St	1787	2553.0	30.0
+5752.09	Greenpoint Ave & West St	1840	2780.0	33.8
+5755.01	Washington Pl & Broadway	1942	2475.0	21.5
+5755.14	University Pl & E 8 St	2651	3741.0	29.1
+5755.15	Washington Pl & Greene St	1907	2540.0	24.9
+5763.03	Carmine St & 6 Ave	4623	6146.0	24.8
+5764.02	65 Pl & 53 Ave	160	198.0	19.2
+5769.06	Ave C & E 16 St	1404	1759.0	20.2
+5772.05	Morton St & Greenwich St	2057	2897.0	29.0
+5779.08	1 Ave & E 16 St	3509	4105.0	14.5
+5779.09	E 13 St & Ave A	2123	2586.0	17.9
+5779.10	E 14 St & 1 Ave	2396	3176.0	24.6
+5779.11	Ave A & E 14 St	5509	6633.0	17.0
+5785.05	Greenpoint Ave & Manhattan Ave	2213	2856.0	22.5
+5785.10	Kent St & McGuinness Blvd	533	738.0	27.8
+5788.12	E 12 St & 3 Ave	2069	2582.0	19.9
+5788.13	Lafayette St & E 8 St	5996	8152.0	26.4
+5788.15	4 Ave & E 12 St	3164	4010.0	21.1
+5788.16	E 11 St & 3 Ave	2457	3290.0	25.3
+5794.05	India St Pier	1589	2100.0	24.3
+5797.01	MacDougal St & Washington Sq	1675	2383.0	29.7
+5805.05	Barrow St & Hudson St	2072	2801.0	26.0
+5805.07	7 Ave S & Bleecker St	3366	4516.0	25.5
+5806.01	53 Ave & 62 St	104	133.0	21.5
+5820.08	E 13 St & 2 Ave	3637	4692.0	22.5
+5826.02	India St & Manhattan Ave	2139	2785.0	23.2
+5838.09	Washington Pl & 6 Ave	2601	3369.0	22.8
+5845.02	Woodhaven Blvd & Hoffman Dr	250	336.0	25.6
+5847.01	Christopher St & Greenwich St	4101	5358.0	23.5
+5847.06	W 10 St & Washington St	732	1208.0	39.4
+5847.08	Washington St & Barrow St	1533	2201.0	30.3
+5847.09	Washington St & W 10 St	517	916.0	43.6
+5851.01	Greenpoint Ave & Monitor St	160	210.0	23.7
+5854.09	1 Ave & E 18 St	3858	4512.0	14.5
+5854.10	Stuyvesant Walk & 1 Ave Loop	112	259.0	56.8
+5860.02	Green St & McGuinness Blvd	411	524.0	21.6
+5863.07	E 15 St & 3 Ave	3172	4105.0	22.7
+5869.04	Huron St & Franklin St	2141	2915.0	26.6
+5872.08	E 10 St & 5 Ave	1359	1727.0	21.3
+5872.10	E 9 St & 5 Ave	1837	2442.0	24.8
+5878.02	60 Ave & Junction Blvd	145	183.0	20.6
+5880.02	W 4 St & 7 Ave S	4242	5612.0	24.4
+5881.01	Tyler Ave & Maurice Ave	88	108.0	18.2
+5886.13	E 20 St & FDR Dr	3313	3994.0	17.1
+5887.03	Queens Blvd & 56 Ave	264	335.0	21.1
+5896.01	E 17 St & 2 Ave	2144	2770.0	22.6
+5902.07	Eagle St & Manhattan Ave	1640	2070.0	20.8
+5905.12	Broadway & E 14 St	5731	7467.0	23.2
+5905.14	University Pl & E 14 St	5627	7462.0	24.6
+5914.03	W 11 St & 6 Ave	2477	3355.0	26.2
+5914.08	Greenwich Ave & Charles St	2561	3448.0	25.7
+5917.02	Bradley Ave & Greenpoint Ave	233	269.0	13.3
+5920.03	94 St & 57 Ave	98	149.0	34.3
+5922.04	Greenwich St & Perry St	2458	3121.0	21.2
+5922.07	Perry St & Bleecker St	2486	3550.0	30.0
+5922.08	Bank St & Hudson St	1463	1918.0	23.7
+5923.02	51 Ave & 61 St	123	129.0	5.0
+5929.01	E 23 St & 1 Ave	2743	3303.0	17.0
+5929.07	E 23 St & FDR Dr	914	1152.0	20.6
+5930.02	Queens Blvd & Broadway	228	280.0	18.6
+5938.01	E 19 St & 3 Ave	1953	2547.0	23.3
+5938.11	E 16 St & Irving Pl	2446	3110.0	21.3
+5944.01	Franklin St & Dupont St	3279	4028.0	18.6
+5947.04	W 13 St & 5 Ave	2671	3563.0	25.0
+5947.06	E 15 St & 5 Ave	1550	2006.0	22.7
+5953.03	97 St & 57 Ave	86	121.0	28.9
+5955.12	Perry St & Greenwich Ave	2060	2630.0	21.7
+5956.04	64 St & 51 Ave	114	127.0	10.1
+5956.05	50 Ave & 65 St	165	209.0	21.1
+5962.04	56 Ave & 92 St	161	182.0	11.5
+5964.01	Bank St & Washington St	1719	2262.0	24.0
+5971.08	E 20 St & 2 Ave	2385	2927.0	18.5
+5971.09	E 22 St & 2 Ave	2893	3597.0	19.6
+5977.01	McGuinness Blvd & Eagle St	1095	1432.0	23.6
+5980.1	E 17 St & Broadway	83	104.0	20.5
+5980.10	E 17 St & Broadway	5216	6784.0	23.1
+5980.11	Broadway & E 19 St	3464	4518.0	23.3
+5983.04	43 St & 50 Ave	423	529.0	20.0
+5989.02	W 15 St & 6 Ave	3945	5123.0	23.0
+5992.02	36 St & Hunters Point Ave	96	126.0	24.0
+5997.10	W 12 St & Hudson St	2541	3317.0	23.4
+5998.09	61 St & Laurel Hill Blvd	97	144.0	32.6
+6001.01	Borden Ave & Review Ave	169	180.0	6.2
+6004.06	E 27 St & 1 Ave	2862	3351.0	14.6
+6004.07	E 25 St & 1 Ave	1460	1834.0	20.4
+6005.04	55 Ave & 90 St	114	131.0	13.2
+6013.12	Gramercy Park N & Gramercy Park E	2854	3731.0	23.5
+6014.01	St James Ave & 51 Ave	84	114.0	26.1
+6016.06	48 St & 50 Ave	298	354.0	15.8
+6019.04	Ash St & Manhattan Ave	1554	1823.0	14.8
+6022.04	E 16 St & 5 Ave	2741	3596.0	23.8
+6025.08	39 St & 50 Ave	343	436.0	21.4
+6028.01	57 Ave & 98 Pl	101	117.0	13.7
+6030.04	W 13 St & 7 Ave	3084	3947.0	21.9
+6030.06	W 15 St & 7 Ave	2631	3220.0	18.3
+6033.01	31 Pl & Hunters Point Ave	164	179.0	8.6
+6037.02	53 Ave & 94 St	79	101.0	21.4
+6039.06	Washington St & Gansevoort St	3846	5770.0	33.3
+6046.02	E 25 St & 2 Ave	2754	3446.0	20.1
+6047.03	51 Ave & Van Loon St	97	113.0	13.8
+6053.01	Corona Ave & 111 St	85	134.0	36.4
+6055.08	E 20 St & Park Ave	2394	3033.0	21.1
+6056.02	Queens Blvd & Albion Ave	101	147.0	31.3
+6058.08	44 St & 48 Ave	368	525.0	29.9
+6062.03	103 St & Martense Ave	106	118.0	10.3
+6064.08	W 18 St & 6 Ave	3301	4231.0	22.0
+6067.01	48 Ave & 37 St	192	222.0	13.4
+6072.06	Greenwich Ave & 8 Ave	4875	6462.0	24.6
+6072.11	8 Ave & W 16 St	4162	5334.0	22.0
+6072.16	Gansevoort St & Hudson St	1348	2231.0	39.6
+6076.02	30 St & 48 Ave	173	239.0	27.5
+6079.03	1 Ave & E 30 St	2318	2856.0	18.8
+6080.07	90 St & 51 Ave	131	167.0	21.6
+6089.07	Lexington Ave & E 24 St	2917	3638.0	19.8
+6089.08	Lexington Ave & E 26 St	1587	1978.0	19.8
+6089.11	E 26 St & 3 Ave	2897	3649.0	20.6
+6090.03	South Railroad Ave & Broadway	240	325.0	26.1
+6092.01	47 Ave & 48 St	184	229.0	19.8
+6098.02	W 20 St & 5 Ave	2823	3677.0	23.2
+6098.1	Broadway & E 21 St	69	113.0	39.0
+6098.10	Broadway & E 21 St	4591	5969.0	23.1
+6099.02	76 St & 45 Ave	148	211.0	29.8
+6101.11	48 Ave & 41 St	405	546.0	25.9
+6104.01	55 Ave & Center Blvd	1211	1581.0	23.4
+6107.08	W 17 St & 7 Ave	1983	2561.0	22.6
+6108.03	69 St & 43 Ave	168	218.0	23.0
+6110.01	34 St & 48 Ave	100	159.0	37.0
+6115.06	Hudson St & W 13 St	2877	3945.0	27.1
+6115.09	W 15 St & 10 Ave	1579	2359.0	33.1
+6116.03	61 St & Queens Blvd	422	510.0	17.3
+6119.01	49 Ave & 27 St	108	142.0	24.0
+6122.09	2 Ave & E 29 St	3829	4807.0	20.3
+6128.04	49 Ave & 21 St	545	692.0	21.2
+6131.1	E 24 St & Park Ave S	2728	3409.0	20.0
+6131.12	Madison Ave & E 26 St	2443	3271.0	25.3
+6131.13	E 27 St & Park Ave S	2345	3126.0	25.0
+6132.01	82 St & Broadway	261	427.0	38.9
+6134.03	Greenpoint Ave & 47 St	448	573.0	21.9
+6134.13	44 St & Greenpoint Ave	328	460.0	28.7
+6137.04	5 St & 51 Ave	575	767.0	25.0
+6138.07	108 St & 52 Ave	92	124.0	26.0
+6140.05	W 21 St & 6 Ave	7361	9099.0	19.1
+6141.02	72 St & Woodside Ave	129	151.0	14.4
+6143.01	36 St & 47 Ave	147	177.0	17.0
+6143.05	39 St & 47 Ave	277	348.0	20.4
+6148.02	W 17 St & 8 Ave	1923	2437.0	21.1
+6149.02	65 Pl & Woodside Ave	131	175.0	25.2
+6151.03	47 Ave & 31 St	255	321.0	20.6
+6155.03	Corona Ave & 92 St	145	155.0	6.6
+6157.04	10 Ave & W 14 St	2579	4815.0	46.4
+6158.02	Queens Blvd & 56 St	174	226.0	23.1
+6158.06	57 St & 43 Ave	149	187.0	20.2
+6164.09	Lexington Ave & E 29 St	1933	2471.0	21.8
+6165.06	Whitney Ave & Ketcham Pl	122	164.0	25.7
+6167.03	51 St & Queens Blvd	136	179.0	24.2
+6170.02	Vernon Blvd & 50 Ave	2009	2482.0	19.0
+6170.09	Jackson Ave & 49 Ave	2009	2515.0	20.1
+6171.02	111 St & 53 Ave	113	154.0	26.7
+6173.08	Broadway & W 25 St	4979	6372.0	21.9
+6174.03	79 St & Woodside Ave	181	241.0	24.9
+6176.11	40 St & Queens Blvd	844	1074.0	21.4
+6179.07	Center Blvd & 51 Ave	1069	1660.0	35.6
+6182.02	W 20 St & 7 Ave	3692	4632.0	20.3
+6185.04	33 St & 47 Ave	222	255.0	13.0
+6185.07	33 St & Queens Blvd	372	443.0	16.1
+6190.03	W 18 St & 9 Ave	1152	1476.0	22.0
+6190.08	9 Ave & W 18 St	2172	2828.0	23.2
+6191.04	62 St & 43 Ave	160	191.0	16.0
+6191.06	61 St & Woodside Ave	712	854.0	16.6
+6194.06	29 St & Skillman Ave	179	238.0	24.6
+6197.08	E 33 St & 1 Ave	5278	6575.0	19.7
+6197.11	2 Ave & E 31 St	3294	4320.0	23.7
+6198.03	Forley St & Lamont Ave	244	233.0	-4.9
+6200.03	53 St & Roosevelt Ave	198	257.0	23.0
+6203.02	Jackson Ave & 46 Rd	782	1167.0	33.0
+6206.08	E 30 St & Park Ave S	2192	2882.0	23.9
+6207.06	Judge St & Britton Ave	197	197.0	0.2
+6209.05	43 Ave & 47 St	371	518.0	28.3
+6209.08	46 St & Queens Blvd	679	821.0	17.3
+6212.04	48 Ave & 5 St	633	972.0	34.9
+6212.08	Vernon Blvd & 47 Rd	698	965.0	27.7
+6215.04	W 25 St & 6 Ave	2487	3223.0	22.8
+6215.07	W 27 St & 6 Ave	3239	4172.0	22.4
+6216.01	74 St & Woodside Ave	141	212.0	33.6
+6218.04	39 St & Queens Blvd	265	355.0	25.4
+6224.03	W 22 St & 8 Ave	3200	3939.0	18.8
+6224.05	W 20 St & 8 Ave	3030	3890.0	22.1
+6224.06	8 Ave & W 24 St	2015	2566.0	21.5
+6225.03	41 Ave & 67 St	97	127.0	23.9
+6227.02	31 St & Thomson Ave	309	382.0	19.1
+6230.02	1 Ave & E 38 St	4134	5326.0	22.4
+6230.04	FDR Drive & E 35 St	3050	3956.0	22.9
+6231.01	46 Ave & Junction Blvd	90	120.0	25.1
+6233.04	Pier 61 at Chelsea Piers	6226	8595.0	27.6
+6233.05	W 16 St & The High Line	2534	3304.0	23.3
+6234.03	Woodside Ave & Roosevelt Ave	294	393.0	25.3
+6234.04	Woodside Ave & 60 St	134	167.0	19.9
+6237.01	47 Ave & Skillman Ave	87	112.0	22.2
+6239.08	E 31 St & 3 Ave	3729	4626.0	19.4
+6240.05	Elmhurst Ave & Forley St	124	175.0	29.0
+6242.10	51 St & 43 Ave	347	450.0	22.9
+6245.08	46 Rd & 11 St	416	614.0	32.3
+6248.08	5 Ave & E 30 St	3218	4066.0	20.9
+6249.02	41 Ave & 80 St	169	227.0	25.5
+6251.06	43 Ave & 42 St	415	572.0	27.4
+6254.06	Center Blvd & 48 Ave	686	1000.0	31.4
+6257.03	W 24 St & 7 Ave	4483	5794.0	22.6
+6257.06	W 27 St & 7 Ave	3691	4714.0	21.7
+6258.02	72 St & Broadway	404	540.0	25.2
+6258.03	72 St & 41 Ave	115	153.0	25.0
+6260.04	36 St & Queens Blvd	306	374.0	18.1
+6266.06	9 Ave & W 22 St	3449	4173.0	17.3
+6267.08	65 St & Roosevelt Ave	167	210.0	20.5
+6273.03	Case St & 94 St	77	106.0	27.5
+6276.02	Woodside Ave & 55 St	150	197.0	24.0
+6276.05	Skillman Ave & 54 St	211	287.0	26.4
+6278.05	Davis St & Jackson Ave	1024	1509.0	32.2
+6280.12	E 32 St & Park Ave	3425	4228.0	19.0
+6283.05	48 St & Skillman Ave	395	533.0	25.9
+6286.02	46 Ave & 5 St	1844	2518.0	26.8
+6287.02	111 St & 49 Ave	134	198.0	32.4
+6289.06	Broadway & W 29 St	4293	5603.0	23.4
+6290.06	41 Ave & 77 St	392	495.0	20.7
+6290.13	79 St & Roosevelt Ave	188	196.0	4.1
+6292.03	43 Ave & 40 St	329	414.0	20.6
+6297.07	8 Ave & W 27 St	2175	2793.0	22.1
+6297.08	W 25 St & 8 Ave	1711	2028.0	15.7
+6298.04	69 St & 38 Ave	127	171.0	25.6
+6300.04	Skillman Ave & 43 Ave	375	503.0	25.5
+6303.02	1 Ave & E 42 St	1193	1670.0	28.6
+6304.04	98 St & 41 Ave	118	132.0	10.5
+6306.01	W 20 St & 10 Ave	2179	2911.0	25.1
+6306.06	W 22 St & 10 Ave	3917	5209.0	24.8
+6306.07	W 20 St & 11 Ave	1483	2062.0	28.1
+6307.07	61 St & 39 Ave	688	840.0	18.1
+6310.06	27 St & Hunter St	1180	1670.0	29.3
+6313.10	Lexington Ave & E 36 St	2472	3167.0	21.9
+6314.02	Elmhurst Ave & Roosevelt Ave	320	336.0	4.7
+6316.05	39 Dr & 52 St	340	427.0	20.4
+6319.01	45 Rd & 11 St	442	598.0	26.1
+6319.03	44 Dr & 21 St	1170	1483.0	21.1
+6319.04	11 St & 44 Rd	531	660.0	19.5
+6319.07	45 Ave & 21 St	590	837.0	29.5
+6322.01	E 33 St & 5 Ave	2551	3369.0	24.3
+6323.04	84 St & Roosevelt Ave	219	290.0	24.5
+6323.11	Ithaca St & Baxter Ave	365	451.0	19.1
+6325.01	43 St & Skillman Ave	294	410.0	28.2
+6331.01	W 31 St & 7 Ave	6238	7663.0	18.6
+6332.06	74 St & 37 Ave	752	961.0	21.7
+6332.10	Broadway & 74 St	924	1081.0	14.5
+6334.03	Skillman Ave & Honeywell St	130	191.0	32.1
+6337.09	103 St & 41 Ave	97	140.0	30.8
+6339.06	W 25 St & 9 Ave	3088	3962.0	22.1
+6340.09	37 Ave & 63 St	138	174.0	20.8
+6346.07	Warren St & Roosevelt Ave	316	319.0	0.8
+6349.03	39 Ave & 56 St	177	214.0	17.4
+6352.01	44 Dr & Jackson Ave	1641	2194.0	25.2
+6356.01	87 St & Roosevelt Ave	124	139.0	10.8
+6358.05	48 St & Barnett Ave	188	227.0	17.1
+6361.03	9 St & 44 Rd	314	491.0	36.1
+6364.07	6 Ave & W 33 St	5136	6689.0	23.2
+6364.1	6 Ave & W 34 St	85	101.0	16.2
+6364.10	6 Ave & W 34 St	3846	4787.0	19.7
+6365.10	79 St & 37 Ave	366	494.0	26.0
+6373.07	W 30 St & 8 Ave	2234	2877.0	22.4
+6374.05	71 St & 37 Ave	123	178.0	30.9
+6379.03	1 Ave & E 44 St	1220	1587.0	23.1
+6380.10	39 Ave & 99 St	128	149.0	14.1
+6382.05	W 26 St & 10 Ave	2380	3073.0	22.5
+6383.06	60 St & 37 Ave	127	169.0	24.9
+6389.09	E 39 St & Lexington Ave	3288	4192.0	21.6
+6392.02	39 Ave & 54 St	96	132.0	27.5
+6395.01	21 St & 43 Ave	271	405.0	33.1
+6398.06	W 37 St & 5 Ave	2105	2749.0	23.4
+6398.08	E 35 St & Madison Ave	1916	2341.0	18.2
+6399.06	86 St & 37 Ave	255	318.0	19.8
+6401.01	43 St & 37 Ave	99	145.0	31.5
+6401.03	39 Ave & 45 St	351	421.0	16.6
+6408.08	75 St & 35 Ave	287	431.0	33.4
+6414.07	Roosevelt Ave & 104 St	178	229.0	22.1
+6416.06	W 29 St & 9 Ave	2248	2896.0	22.4
+6417.11	65 St & Broadway	128	182.0	29.7
+6422.08	E 43 St & 2 Ave	1656	2113.0	21.6
+6422.09	E 44 St & 2 Ave	1553	1908.0	18.6
+6425.04	11 Ave & W 27 St	3379	4531.0	25.4
+6429.01	Queens Plaza North & Crescent St	2011	2785.0	27.8
+6432.08	Park Ave & E 41 St	1821	2605.0	30.1
+6432.09	Park Ave & E 42 St	4453	5671.0	21.5
+6432.11	E 40 St & Park Ave	2275	3069.0	25.9
+6432.15	Park Ave & E 40 St	402	534.0	24.7
+6433.01	92 St & 37 Ave	83	112.0	26.1
+6435.02	48 St & 37 Ave	474	655.0	27.7
+6435.03	50 St & Barnett Ave	342	430.0	20.4
+6438.05	11 St & 43 Ave	336	443.0	24.2
+6441.01	Broadway & W 36 St	1116	1592.0	29.9
+6441.02	Broadway & W 37 St	795	1139.0	30.2
+6441.06	W 37 St & Broadway	808	1196.0	32.4
+6442.08	81 St & 35 Ave	315	385.0	18.3
+6448.07	111 St & Roosevelt Ave	248	311.0	20.1
+6450.05	8 Ave & W 31 St	5047	6542.0	22.9
+6450.12	8 Ave & W 33 St	3447	4047.0	14.8
+6451.07	34 Ave & 74 St	405	564.0	28.2
+6453.02	34 St & 38 Ave	404	492.0	17.8
+6457.06	104 St & 38 Ave	100	112.0	10.7
+6459.04	10 Ave & W 28 St	3530	4664.0	24.3
+6459.07	W 30 St & 10 Ave	4965	6526.0	23.9
+6460.06	62 St & 34 Ave	130	170.0	23.4
+6462.05	40 Ave & Crescent St	445	550.0	19.1
+6462.09	29 St & 40 Ave	208	235.0	11.5
+6462.19	28 St & 41 Ave	949	1284.0	26.1
+6464.08	E 45 St & 3 Ave	1272	1557.0	18.3
+6464.09	E 44 St & Lexington Ave	2882	3617.0	20.3
+6465.04	95 St & 35 Ave	140	159.0	11.9
+6468.01	54 St & 37 Ave	83	118.0	29.5
+6471.02	21 St & Queens Plaza North	799	967.0	17.4
+6474.11	E 40 St & 5 Ave	3222	4099.0	21.4
+6475.07	86 St & 35 Ave	300	335.0	10.3
+6483.06	W 36 St & 7 Ave	1860	2434.0	23.6
+6486.07	38 St & Northern Blvd	175	249.0	29.8
+6492.04	W 33 St & 10 Ave	2705	3483.0	22.3
+6492.08	9 Ave & W 33 St	5254	6987.0	24.8
+6493.03	34 Ave & 71 St	393	506.0	22.4
+6495.17	31 St & Northern Blvd	692	874.0	20.8
+6498.09	E 47 St & 1 Ave	1473	2026.0	27.3
+6498.10	E 47 St & 2 Ave	2270	3223.0	29.6
+6502.01	55 St & Northern Blvd	271	354.0	23.5
+6505.01	24 St & 41 Ave (original)	139	217.0	36.0
+6509.07	92 St & 35 Ave	148	170.0	12.8
+6511.03	50 St & Northern Blvd	316	451.0	29.9
+6514.08	Vernon Blvd & 41 Rd	286	498.0	42.5
+6515.01	Mets Plaza at Citi Field	182	330.0	44.8
+6517.08	W 42 St & 6 Ave	2603	3559.0	26.9
+6518.13	34 Ave & 83 St	479	575.0	16.7
+6520.06	43 St & 35 Ave	297	347.0	14.5
+6520.07	42 Pl & Northern Blvd	240	360.0	33.3
+6526.01	W 35 St & 8 Ave	1522	2027.0	24.9
+6526.05	8 Ave & W 38 St	4446	5740.0	22.5
+6527.07	75 St & Northern Blvd	120	133.0	9.9
+6529.02	37 Ave & 35 St	371	474.0	21.7
+6532.06	E 51 St & 1 Ave	2135	2693.0	20.7
+6533.02	37 Ave & 106 St	92	108.0	14.8
+6535.04	W 34 St & Hudson Blvd E	3350	4397.0	23.8
+6536.02	62 St & Northern Blvd	103	142.0	27.3
+6538.11	38 Ave & 29 St	508	658.0	22.8
+6541.03	E 48 St & 3 Ave	1859	2401.0	22.6
+6545.07	Broadway & 51 St	291	343.0	15.1
+6551.02	W 44 St & 5 Ave	2003	2663.0	24.8
+6551.11	E 43 St & Madison Ave	3448	4339.0	20.5
+6551.16	E 46 St & Madison Ave	1095	1240.0	11.7
+6552.07	34 Ave & 89 St	548	686.0	20.1
+6554.05	34 Ave & 48 St	311	441.0	29.4
+6560.01	Broadway & W 41 St	2426	2929.0	17.2
+6560.14	W 40 St & 7 Ave	1764	2261.0	22.0
+6560.15	Broadway & W 38 St	2694	3408.0	21.0
+6561.01	81 St & 34 Ave	612	753.0	18.7
+6563.12	35 Ave & 37 St	591	844.0	30.0
+6566.01	Southpoint Park	248	609.0	59.3
+6569.07	W 36 St & 9 Ave	1366	1738.0	21.4
+6569.08	W 35 St & Dyer Ave	920	1146.0	19.7
+6569.09	W 35 St & 9 Ave	1263	1519.0	16.9
+6570.06	72 St & Northern Blvd	188	221.0	14.9
+6572.08	36 Ave & 31 St	1033	1199.0	13.8
+6575.03	E 51 St & 2 Ave	1725	2209.0	21.9
+6576.07	102 St & 34 Ave	113	123.0	8.0
+6578.01	W 34 St & 11 Ave	2309	3176.0	27.3
+6579.03	58 St & 32 Ave	143	170.0	15.8
+6581.14	24 St & 38 Ave	267	354.0	24.5
+6584.12	E 47 St & Park Ave	2885	3256.0	11.4
+6585.11	34 Ave & Junction Blvd	197	287.0	31.3
+6587.04	Broadway & 49 St	139	184.0	24.3
+6593.14	W 43 St & 6 Ave	1309	1677.0	22.0
+6593.15	6 Ave & W 45 St	2609	3311.0	21.2
+6594.02	85 St & Northern Blvd	237	272.0	13.0
+6596.10	34 Ave & 45 St	331	438.0	24.3
+6599.01	Roosevelt Island Tramway	754	1381.0	45.4
+6602.03	W 41 St & 8 Ave	4933	5846.0	15.6
+6602.05	W 42 St & 8 Ave	2827	3430.0	17.6
+6603.06	32 Ave & 77 St	120	155.0	22.4
+6603.07	78 St & Northern Blvd	421	547.0	23.1
+6605.08	34 St & 35 Ave	463	549.0	15.7
+6608.09	E 54 St & 1 Ave	2286	2982.0	23.4
+6609.03	34 Ave & 108 St	117	136.0	14.0
+6611.02	W 37 St & 10 Ave	4021	4886.0	17.7
+6611.07	Hudson Blvd W & W 36 St	1416	1800.0	21.3
+6612.09	71 St & 32 Ave	180	213.0	15.5
+6614.01	28 St & 36 Ave	544	706.0	22.9
+6617.02	E 53 St & 3 Ave	2274	2840.0	19.9
+6617.09	E 53 St & Lexington Ave	1925	2335.0	17.6
+6618.02	100 St & Northern Blvd	119	135.0	11.9
+6621.06	31 Ave & 57 St	164	265.0	38.1
+6626.01	E 48 St & 5 Ave	2140	2816.0	24.0
+6626.11	W 48 St & Rockefeller Plaza	1418	1949.0	27.2
+6627.12	93 St & Northern Blvd	190	235.0	19.2
+6629.06	48 St & Broadway	661	850.0	22.2
+6633.01	Shea Rd & Boat Basin Pl	41	157.0	73.9
+6636.04	32 Ave & 84 St	74	104.0	28.6
+6638.08	34 Ave & 38 St	576	799.0	28.0
+6644.07	W 42 St & Dyer Ave	2345	2722.0	13.8
+6644.08	9 Ave & W 39 St	3081	3944.0	21.9
+6645.06	32 Ave & 75 St	83	122.0	31.9
+6650.07	E 55 St & 2 Ave	2299	3148.0	27.0
+6654.05	31 Ave & 61 St	152	231.0	34.3
+6656.05	21 St & 38 Ave	161	192.0	16.3
+6659.01	E 51 St & Lexington Ave	1564	1789.0	12.6
+6659.03	E 53 St & Madison Ave	1518	1893.0	19.8
+6659.09	Madison Ave & E 51 St	1160	1314.0	11.7
+6659.10	E 50 St & Park Ave	865	1261.0	31.4
+6660.07	96 St & Northern Blvd	166	178.0	6.5
+6662.01	49 St & 31 Ave	427	521.0	18.0
+6662.09	51 St & Hobart St	243	335.0	27.4
+6664.05	40 Ave & 9 St	333	433.0	23.1
+6667.04	W 47 St & 6 Ave	776	1027.0	24.5
+6667.12	W 47 St & 6 Ave	548	706.0	22.3
+6668.06	90 St & 32 Ave	209	270.0	22.6
+6670.03	43 St & Broadway	464	620.0	25.2
+6676.02	W 45 St & 8 Ave	3578	4701.0	23.9
+6677.03	32 Ave & 81 St	185	243.0	24.0
+6679.11	35 St & 34 Ave	400	532.0	24.9
+6682.03	E 58 St & 1 Ave (NE Corner)	1285	1710.0	24.9
+6682.08	E 60 St & York Ave	904	1159.0	22.0
+6683.01	112 St & Northern Blvd	90	109.0	17.2
+6686.07	72 St & 31 Ave	206	227.0	9.3
+6688.01	Crescent St & 35 Ave	410	521.0	21.4
+6691.11	E 56 St & 3 Ave	2152	2594.0	17.1
+6692.03	104 St & 32 Ave	112	132.0	14.9
+6700.01	W 52 St & 5 Ave	1623	2180.0	25.5
+6700.14	W 51 St & Rockefeller Plaza	949	1262.0	24.8
+6701.05	Jackson Mill Rd & 93 St	130	150.0	13.2
+6703.06	46 St & 30 Rd	223	346.0	35.5
+6708.04	Broadway & W 48 St	3263	4080.0	20.0
+6709.01	31 Ave & 84 St	116	147.0	21.3
+6709.05	31 Ave & 86 St	111	155.0	28.4
+6711.13	Steinway St & Broadway	1658	1961.0	15.5
+6717.06	9 Ave & W 45 St	3475	4387.0	20.8
+6718.02	77 St & 31 Ave	243	289.0	16.0
+6720.07	34 Ave & 31 St	503	675.0	25.5
+6723.10	E 58 St & 1 Ave (NW Corner)	2118	2923.0	27.5
+6726.01	11 Ave & W 41 St	6226	7486.0	16.8
+6727.02	30 Ave & 70 St	149	178.0	16.2
+6729.02	21 St & 36 Ave	266	315.0	15.6
+6732.01	E 56 St & Madison Ave	1746	1970.0	11.4
+6733.01	99 St & Astoria Blvd	129	140.0	8.1
+6735.03	50 St & 30 Ave	422	458.0	7.8
+6737.03	36 Ave & 10 St	304	419.0	27.5
+6740.01	W 52 St & 6 Ave	1495	1693.0	11.7
+6740.10	W 51 St & 6 Ave	1762	2394.0	26.4
+6741.03	91 St & 31 Ave	104	140.0	26.0
+6743.06	Newton Rd & 44 St	376	443.0	15.0
+6747.06	W 49 St & 8 Ave	2051	2696.0	23.9
+6747.07	8 Ave & W 49 St	4016	5462.0	26.5
+6748.04	82 St & 30 Ave	124	145.0	14.3
+6750.16	35 St & Broadway	688	915.0	24.8
+6753.08	1 Ave & E 62 St	3749	4888.0	23.3
+6756.01	W 43 St & 10 Ave	4975	5900.0	15.7
+6756.05	W 44 St & 11 Ave	3329	4065.0	18.1
+6757.03	73 St & 25 Ave	96	133.0	28.0
+6759.15	Crescent St & 34 Ave	542	718.0	24.5
+6762.02	E 58 St & 3 Ave	2890	3845.0	24.8
+6765.01	12 Ave & W 40 St	3643	5937.0	38.6
+6766.03	Bulova Ave & Brooklyn Queens Expressway W	681	815.0	16.4
+6771.13	W 54 St & 6 Ave	1168	1507.0	22.5
+6772.11	30 Ave & 96 St	108	141.0	23.5
+6774.13	30 Ave & 47 St	374	437.0	14.5
+6779.05	Broadway & W 53 St	2777	3497.0	20.6
+6779.07	W 51 St & 7 Ave	1590	2006.0	20.8
+6780.06	87 St & 30 Ave	101	125.0	18.9
+6782.01	31 Ave & Steinway St	946	1277.0	25.9
+6786.02	W 47 St & 9 Ave	2494	3114.0	19.9
+6787.02	30 Ave & 80 St	96	110.0	12.9
+6789.08	Broadway & 31 St	561	667.0	15.9
+6789.20	31 St & Broadway	1131	1334.0	15.2
+6795.01	W 46 St & 11 Ave	1899	2456.0	22.7
+6798.01	34 Ave & 21 St	348	449.0	22.5
+6801.16	E 61 St & Madison Ave	1585	1959.0	19.1
+6804.01	49 St & 25 Ave	163	197.0	17.5
+6806.06	35 Ave & 10 St	570	703.0	18.9
+6809.07	W 56 St & 6 Ave	2319	2862.0	19.0
+6809.09	W 55 St & 6 Ave	1862	2412.0	22.8
+6810.01	92 St & Astoria Blvd	83	107.0	22.8
+6812.06	30 Ave & 41 St	708	892.0	20.6
+6814.01	Motorgate	786	1220.0	35.6
+6816.07	8 Ave & W 52 St	3301	4264.0	22.6
+6817.15	25 Ave & 85 St	110	126.0	13.0
+6819.15	31 Ave & 34 St	964	1282.0	24.8
+6822.09	1 Ave & E 68 St	4726	5912.0	20.1
+6824.07	W 47 St & 10 Ave	3368	4081.0	17.5
+6825.03	77 St & 24 Ave	143	164.0	12.9
+6827.11	Crescent St & Broadway	1130	1519.0	25.6
+6830.02	E 63 St & 3 Ave	2221	2769.0	19.8
+6830.04	3 Ave & E 62 St	1920	2567.0	25.2
+6836.07	34 Ave & 13 St	182	251.0	27.6
+6839.04	E 58 St & Madison Ave	1708	2383.0	28.3
+6839.15	Central Park S & Grand Army Plaza	2417	4074.0	40.7
+6842.02	46 St & 28 Ave	333	387.0	14.0
+6847.02	Broadway & W 56 St	1903	2600.0	26.8
+6847.05	7 Ave & W 55 St	1956	2485.0	21.3
+6848.04	88 St & Astoria Blvd	85	110.0	22.8
+6850.01	38 St & 30 Ave	1118	1296.0	13.7
+6854.05	W 50 St & 9 Ave	2455	3251.0	24.5
+6857.09	31 Ave & 30 St	856	1133.0	24.5
+6860.12	E 65 St & 2 Ave	1595	2111.0	24.5
+6865.03	21 St & 31 Dr	561	753.0	25.5
+6873.01	34th Ave & Vernon Blvd	538	774.0	30.5
+6876.04	Central Park S & 6 Ave	3542	6303.0	43.8
+6877.05	Jackson Mill Rd & 24 Ave	54	105.0	48.7
+6879.04	28 Ave & 44 St	460	540.0	14.8
+6884.03	W 56 St & 8 Ave	2680	3631.0	26.2
+6887.03	35 St & 30 Ave	784	1020.0	23.1
+6889.12	E 72 St & York Ave	3151	3693.0	14.7
+6890.01	W 53 St & 10 Ave	3167	3812.0	16.9
+6890.06	W 50 St & 10 Ave	1465	1655.0	11.5
+6893.10	31 Ave & Crescent St	709	895.0	20.8
+6896.16	E 68 St & 3 Ave	1754	2271.0	22.8
+6901.01	Broadway & 12 St	451	594.0	24.1
+6904.06	5 Ave & E 63 St	1007	2083.0	51.7
+6907.03	46 St & 25 Ave	277	301.0	8.0
+6912.01	7 Ave & Central Park South	4136	6809.0	39.3
+6915.02	Steinway St & 28 Ave	978	1237.0	20.9
+6920.05	W 54 St & 9 Ave	3049	3942.0	22.7
+6921.04	23 Ave & 83 St	88	119.0	26.3
+6923.20	31 St & Newtown Ave	1591	2035.0	21.8
+6925.09	2 Ave & E 72 St	3147	4170.0	24.5
+6926.01	W 52 St & 11 Ave	2106	2813.0	25.1
+6927.03	Ditmars Blvd & 76 St	170	188.0	9.8
+6929.01	23 St & 31 Ave	578	706.0	18.2
+6932.14	E 67 St & Park Ave	1095	1466.0	25.3
+6932.15	E 68 St & Madison Ave	1230	1760.0	30.1
+6935.01	Ditmars Blvd & 48 St	213	236.0	9.9
+6937.07	Vernon Blvd & 10 St	369	551.0	33.0
+6943.07	25 Ave & 41 St	723	878.0	17.7
+6948.1	Broadway & W 58 St	129	172.0	25.1
+6948.10	Broadway & W 58 St	4875	7253.0	32.8
+6951.03	28 Ave & 35 St	541	721.0	25.0
+6953.08	E 74 St & 1 Ave	2876	3707.0	22.4
+6955.01	W 56 St & 10 Ave	2400	2880.0	16.7
+6955.05	W 54 St & 11 Ave	3308	4364.0	24.2
+6958.06	Crescent St & 30 Ave	1018	1344.0	24.3
+6960.12	3 Ave & E 71 St	1213	1722.0	29.5
+6964.05	Ditmars Blvd & 73 St	98	117.0	16.6
+6966.04	31 Ave & 14 St	589	756.0	22.1
+6969.08	E 66 St & Madison Ave	980	1366.0	28.3
+6970.02	Ditmars Blvd & 102 St	109	143.0	23.6
+6978.04	Ditmars Blvd & 94 St	216	237.0	9.0
+6981.16	37 St & 24 Ave	326	424.0	23.1
+6986.07	Columbus Ave & W 59 St	2948	3734.0	21.0
+6989.07	31 St & Astoria Blvd	744	948.0	21.5
+6991.12	E 75 St & 3 Ave	1382	1923.0	28.1
+6994.06	Ditmars Blvd & 79 St	147	165.0	10.8
+6996.01	30 Ave & 21 St	342	425.0	19.6
+6998.08	E 72 St & Park Ave	1725	2314.0	25.5
+7003.06	Vernon Blvd & 31 Ave	712	1036.0	31.3
+7009.02	Steinway St & 23 Ave	335	391.0	14.4
+7009.06	43 St & 23 Ave	281	349.0	19.4
+7014.12	Broadway & W 61 St	2929	4401.0	33.4
+7018.01	31 St & Hoyt Ave N	629	801.0	21.5
+7020.02	E 77 St & 1 Ave	3526	4305.0	18.1
+7023.04	W 59 St & 10 Ave	2871	3665.0	21.7
+7026.08	Newtown Ave & 23 St	753	924.0	18.5
+7028.04	3 Ave & E 72 St	1454	2083.0	30.2
+7032.02	76 St & 21 Ave	147	203.0	27.4
+7032.06	Hazen St & 20 Ave	106	127.0	16.3
+7034.09	30 Ave & 12 St	226	317.0	28.7
+7039.03	Ditmars Blvd & 43 St	500	593.0	15.7
+7047.07	35 St & 23 Ave	316	402.0	21.4
+7049.04	E 82 St & East End Ave	1314	1686.0	22.1
+7052.01	W 63 St & Broadway	2527	3500.0	27.8
+7057.07	E 78 St & 2 Ave	1291	1768.0	27.0
+7059.01	11 Ave & W 59 St	2167	2799.0	22.6
+7059.08	West End Ave & W 60 St	4270	5482.0	22.1
+7060.02	21 Ave & 80 St	103	140.0	26.7
+7062.07	18 St & 27 Ave	581	698.0	16.7
+7066.01	20 Ave & 48 St	135	205.0	34.2
+7068.07	8 St & Astoria Blvd	378	481.0	21.4
+7074.01	Steinway St & Ditmars Blvd	280	334.0	16.0
+7079.06	Central Park W & W 68 St	2495	4588.0	45.6
+7082.08	23 Ave & 31 St	579	823.0	29.6
+7082.14	23 Rd & 31 St	225	251.0	10.2
+7084.12	E 81 St & York Ave	2001	2504.0	20.1
+7092.06	E 77 St & 3 Ave	2200	2881.0	23.6
+7098.05	27 Ave & 9 St	416	558.0	25.4
+7100.07	5 Ave & E 72 St	2385	4736.0	49.6
+7111.10	36 St & Ditmars Blvd	532	722.0	26.3
+7113.08	East End Ave & E 86 St	788	1219.0	35.4
+7116.04	W 67 St & Broadway	3363	4592.0	26.8
+7119.04	24 Ave & 29 St	392	620.0	36.7
+7121.02	E 80 St & 2 Ave	1909	2547.0	25.0
+7123.04	W 64 St & Thelonious Monk Circle	3111	3691.0	15.7
+7126.01	21 St & Hoyt Ave S	553	992.0	44.2
+7128.08	E 76 St & Park Ave	1780	2369.0	24.9
+7132.08	27 Ave & 3 St	283	319.0	11.4
+7137.04	Steinway St & 21 Ave	393	469.0	16.3
+7141.07	Central Park W & W 72 St	2512	4284.0	41.4
+7144.02	31 St & Ditmars Blvd	1556	1906.0	18.4
+7146.04	E 85 St & York Ave	1172	1483.0	20.9
+7149.05	Amsterdam Ave & W 66 St	1811	2221.0	18.5
+7152.10	24 Ave & 26 St	519	586.0	11.4
+7154.10	3 Ave & E 82 St	2197	2982.0	26.3
+7159.08	Astoria Park S & Shore Blvd	542	912.0	40.5
+7161.08	5 Ave & E 78 St	1569	2980.0	47.4
+7163.07	20 Ave & 42 St	167	201.0	16.7
+7165.01	26 Ave & 2 St	319	380.0	15.9
+7170.04	35 St & 21 Ave	205	278.0	26.2
+7175.05	Columbus Ave & W 72 St	4156	5640.0	26.3
+7178.02	23 Ave & 27 St	363	483.0	24.8
+7180.02	E 84 St & 1 Ave	1672	2153.0	22.3
+7183.03	Riverside Blvd & W 67 St	2681	3957.0	32.3
+7186.15	19 St & 24 Ave	442	710.0	37.8
+7188.10	E 81 St & Park Ave	1109	1420.0	21.9
+7188.13	Madison Ave & E 82 St	2009	2673.0	24.9
+7196.04	20 Ave & 38 St	280	396.0	29.3
+7202.07	31 St & 21 Ave	321	448.0	28.4
+7204.08	E 89 St & York Ave	1775	2126.0	16.5
+7207.08	W 70 St & Amsterdam Ave	3417	4640.0	26.4
+7210.07	21 St & 23 Ave	202	289.0	30.0
+7212.05	E 85 St & 3 Ave	3023	4041.0	25.2
+7220.01	Steinway St & 19 Ave	137	160.0	14.4
+7230.10	W 74 St & Columbus Ave	1712	2226.0	23.1
+7233.05	Crescent St & Ditmars Blvd	322	438.0	26.5
+7235.13	E 88 St & 1 Ave	1899	2499.0	24.0
+7243.04	E 84 St & Park Ave	1483	1983.0	25.2
+7253.04	Central Park W & W 76 St	1705	2642.0	35.5
+7256.01	20 Ave & 31 St	156	200.0	21.9
+7260.09	Amsterdam Ave & W 73 St	3905	5241.0	25.5
+7265.10	E 89 St & 3 Ave	1821	2403.0	24.2
+7271.01	Shore Blvd & Astoria Park	108	245.0	56.0
+7281.09	W 76 St & Columbus Ave	1641	2242.0	26.8
+7284.01	21 Ave & Crescent St	660	742.0	11.1
+7286.01	E 91 St & 2 Ave	1862	2666.0	30.2
+7286.02	E 93 St & 2 Ave	1075	1368.0	21.4
+7286.05	1 Ave & E 94 St	915	1189.0	23.1
+7288.04	Riverside Dr & W 72 St	1904	2969.0	35.9
+7291.06	Ditmars Blvd & 19 St	350	538.0	35.0
+7293.10	E 88 St & Park Ave	1584	2103.0	24.7
+7304.08	W 82 St & Central Park W	1872	2725.0	31.3
+7311.02	Amsterdam Ave & W 79 St	3082	4048.0	23.9
+7311.07	W 78 St & Broadway	1670	2138.0	21.9
+7314.03	21 St & 21 Ave	507	580.0	12.5
+7323.09	5 Ave & E 87 St	2313	3983.0	41.9
+7327.01	Wards Meadow Comfort Station	656	1046.0	37.3
+7338.02	2 Ave & E 96 St	1448	1820.0	20.4
+7340.06	Riverside Dr & W 78 St	837	1388.0	39.7
+7342.01	21 Ave & Shore Blvd	309	414.0	25.4
+7344.01	E 94 St & Madison Ave	1065	1467.0	27.4
+7344.05	E 91 St & Park Ave	1689	2396.0	29.5
+7354.01	Central Park W & W 85 St	2080	3277.0	36.5
+7360.10	Amsterdam Ave & W 82 St	2625	3436.0	23.6
+7363.03	21 St & 20 Ave	111	133.0	16.3
+7365.08	E 97 St & 3 Ave	620	891.0	30.4
+7365.13	E 95 St & 3 Ave	1091	1542.0	29.2
+7382.04	W 84 St & Columbus Ave	1256	1507.0	16.7
+7386.10	2 Ave & E 99 St	720	902.0	20.2
+7388.10	Riverside Dr & W 82 St	1514	2206.0	31.4
+7391.02	20 Ave & Shore Blvd	69	106.0	35.1
+7393.09	E 97 St & Madison Ave	1375	2166.0	36.5
+7407.13	E 102 St & 1 Ave	1081	1356.0	20.3
+7409.04	W 84 St & Amsterdam Ave	1673	2497.0	33.0
+7414.17	3 Ave & E 100 St	601	761.0	21.0
+7432.09	W 89 St & Columbus Ave	2124	2717.0	21.8
+7436.16	E 103 St & 2 Ave	920	1158.0	20.6
+7443.01	Madison Ave & E 99 St	1154	1451.0	20.5
+7443.17	E 98 St & Park Ave	557	730.0	23.7
+7453.01	Central Park W & W 91 St	1851	3156.0	41.4
+7453.08	W 94 St & Central Park W	145	179.0	18.9
+7456.03	E 106 St & 1 Ave	694	899.0	22.8
+7458.03	W 87 St & Amsterdam Ave	1800	2398.0	24.9
+7458.09	W 90 St & Amsterdam Ave	1210	1738.0	30.4
+7463.09	E 103 St & Lexington Ave	903	1107.0	18.4
+7484.05	W 87 St & West End Ave	1880	2323.0	19.1
+7488.24	E 102 St & Park Ave	669	871.0	23.2
+7502.01	W 92 St & Broadway	1462	1985.0	26.4
+7504.18	E 106 St & Lexington Ave	659	831.0	20.7
+7504.19	3 Ave & E 109 St	539	706.0	23.6
+7511.19	5 Ave & E 103 St	1620	2409.0	32.8
+7514.06	Icahn Stadium Plaza	463	721.0	35.8
+7520.07	Columbus Ave & W 95 St	2696	3481.0	22.6
+7522.02	1 Ave & E 110 St	1171	1485.0	21.1
+7524.09	West End Ave & W 94 St	1239	1735.0	28.6
+7524.16	Riverside Dr & W 91 St	868	1500.0	42.1
+7528.31	E 106 St & Madison Ave	833	1161.0	28.3
+7538.14	W 100 St & Manhattan Ave	1294	1789.0	27.7
+7538.18	Central Park W & W 97 St	1747	2995.0	41.7
+7540.02	E 114 St & 1 Ave	557	829.0	32.8
+7540.05	Pleasant Ave & E 116 St	1245	1507.0	17.4
+7541.01	W 95 St & Broadway	1695	2288.0	25.9
+7543.15	3 Ave & E 112 St	416	614.0	32.2
+7563.06	E 116 St & 2 Ave	504	609.0	17.2
+7567.06	Lexington Ave & E 111 St	947	1156.0	18.1
+7571.01	Sunken Meadow Comfort Station	195	417.0	53.2
+7577.27	Central Park W & W 103 St	1319	1889.0	30.2
+7579.01	Pleasant Ave & E 120 St	394	485.0	18.7
+7580.01	W 100 St & Broadway	2068	2622.0	21.1
+7587.16	W 111 St & 5 Ave	1331	1651.0	19.4
+7595.17	Columbus Ave & W 103 St	668	821.0	18.7
+7596.11	1 Ave & E 118 St	969	1131.0	14.3
+7599.02	E 115 St & Madison Ave	602	643.0	6.4
+7599.09	E 115 St & Lexington Ave	698	951.0	26.6
+7602.05	Lenox Ave & W 111 St	1542	2313.0	33.3
+7606.01	W 106 St & Central Park W	1362	1879.0	27.5
+7610.13	W 104 St & Amsterdam Ave	1234	1687.0	26.9
+7611.02	E 118 St & 3 Ave	626	824.0	24.0
+7617.07	Central Park North & Adam Clayton Powell Blvd	1636	2853.0	42.7
+7618.01	Bronx Shore Comfort Station	116	217.0	46.5
+7619.05	W 107 St & Columbus Ave	1215	1526.0	20.4
+7622.12	2 Ave & E 122 St	375	527.0	28.8
+7623.13	Riverside Dr & W 104 St	1144	2025.0	43.5
+7625.18	E 118 St & Park Ave	306	433.0	29.4
+7626.02	Willow Ave & E 133 St	76	144.0	47.1
+7627.10	Lenox Ave & W 115 St	673	946.0	28.9
+7631.23	Frederick Douglass Blvd & W 112 St	1824	2397.0	23.9
+7634.01	W 106 St & Amsterdam Ave	1232	1692.0	27.2
+7636.05	E 123 St & Lexington Ave	621	788.0	21.2
+7640.04	E 118 St & Madison Ave	645	876.0	26.3
+7643.18	Adam Clayton Powell Blvd & W 115 St	646	836.0	22.7
+7646.04	W 110 St & Amsterdam Ave	1614	2166.0	25.5
+7648.16	2 Ave & E 125 St	648	923.0	29.8
+7650.05	West End Ave & W 107 St	1322	1762.0	25.0
+7652.04	Lexington Ave & E 120 St	495	604.0	18.1
+7654.04	E 138 St & Willow Ave	96	133.0	27.7
+7655.22	Lenox Ave & W 117 St	1331	1771.0	24.9
+7657.03	St Ann's Ave & Bruckner Blvd	150	196.0	23.4
+7658.13	Frederick Douglass Blvd & W 115 St	1378	1740.0	20.8
+7662.13	Lexington Ave & E 127 St	399	539.0	26.0
+7667.04	Madison Ave & E 120 St	573	902.0	36.5
+7669.10	E 138 St & Cypress Ave	244	293.0	16.9
+7670.09	Adam Clayton Powell Blvd & W 118 St	827	1055.0	21.6
+7680.03	Cathedral Pkwy & Broadway	2021	2663.0	24.1
+7682.01	Park Ave & E 124 St	2311	2928.0	21.1
+7685.14	Mt Morris Park W & W 120 St	784	1063.0	26.3
+7687.05	E 135 St & St Ann's Ave	139	162.0	14.3
+7688.12	Frederick Douglass Blvd & W 117 St	1633	2247.0	27.3
+7691.05	Willis Ave & Bruckner Blvd	295	356.0	17.1
+7692.11	W 116 St & Amsterdam Ave	1056	1395.0	24.3
+7696.07	E 128 St & 3 Ave	214	283.0	24.5
+7701.21	5 Ave & W 126 St	730	1017.0	28.2
+7703.14	E 141 St & Jackson Ave	144	178.0	19.3
+7704.04	Adam Clayton Powell Blvd & W 123 St	1114	1379.0	19.2
+7707.08	Brook Ave & E 138 St	208	314.0	33.7
+7712.04	Alexander Ave & E 134 St	297	350.0	15.1
+7712.06	Lincoln Ave & E 134 St	287	389.0	26.2
+7713.01	W 113 St & Broadway	1405	1941.0	27.6
+7713.11	W 116 St & Broadway	1189	1800.0	34.0
+7716.19	Lexington Ave & E 128 St	243	324.0	25.1
+7719.13	Southern Blvd & E 142 St	114	156.0	26.8
+7720.03	Lenox Ave & W 126 St	1894	2421.0	21.8
+7722.06	E 141 St & St Ann's Ave	158	215.0	26.5
+7723.01	St Nicholas Ave & Manhattan Ave	1706	2147.0	20.6
+7726.02	Willis Ave & E 137 St	457	577.0	20.8
+7727.07	Amsterdam Ave & W 119 St	939	1242.0	24.4
+7735.05	5 Ave & W 131 St	612	750.0	18.4
+7735.23	E 128 St & Madison Ave	409	572.0	28.5
+7737.06	St Mary's St & Jackson Ave	220	304.0	27.7
+7738.04	Adam Clayton Powell Blvd & W 126 St	1578	2030.0	22.3
+7740.08	Brook Ave & E 141 St	150	175.0	14.2
+7741.01	Morningside Ave & W 123 St	628	963.0	34.8
+7741.04	Morningside Dr & Amsterdam Ave	466	645.0	27.8
+7744.06	Lincoln Ave & E 138 St	583	695.0	16.1
+7745.07	W 120 St & Claremont Ave	810	1223.0	33.8
+7748.02	E 132 St & Madison Ave	487	576.0	15.4
+7751.05	Wales Ave & E 147 St	162	223.0	27.5
+7753.13	Lenox Ave & W 130 St	738	908.0	18.7
+7755.03	St Ann's Ave & E 144 St	169	228.0	25.9
+7756.10	St Nicholas Ave & W 126 St	1453	1825.0	20.4
+7759.08	Willis Ave & E 141 St	265	436.0	39.2
+7769.06	5 Ave & E 135 St	339	440.0	23.0
+7774.02	Adam Clayton Powell Blvd & W 130 St	473	625.0	24.3
+7777.02	E 144 St & Brook Ave	146	216.0	32.5
+7781.10	E 142 St & 3 Ave	283	353.0	19.9
+7783.18	Broadway & W 122 St	677	938.0	27.8
+7788.13	Southern Blvd & E 149 St	405	452.0	10.3
+7790.04	Lenox Ave & W 133 St	562	668.0	15.9
+7793.02	E 149 St & Eagle Ave	188	259.0	27.4
+7795.09	Frederick Douglass Blvd & W 129 St	510	668.0	23.6
+7798.02	Willis Ave & E 143 St	192	252.0	23.8
+7800.03	Amsterdam Ave & W 125 St	518	717.0	27.8
+7803.02	E 138 St & Park Ave	325	419.0	22.4
+7803.08	E 138 St & Grand Concourse	151	179.0	15.6
+7807.04	Beck St & Leggett Ave	183	243.0	24.8
+7809.13	E 138 St & 5 Ave	361	468.0	22.8
+7812.01	E 149 St & Jackson Ave	327	355.0	8.0
+7814.01	Adam Clayton Powell Blvd & W 132 St	734	870.0	15.6
+7816.14	Brook Ave & E 148 St	177	210.0	15.7
+7818.17	W 129 St & Convent Ave	473	613.0	22.8
+7820.05	Hunts Point Ave & Bryant Ave	102	130.0	21.7
+7821.01	Morris Ave & E 142 St	289	321.0	9.9
+7823.03	Broadway & Moylan Pl	813	1075.0	24.4
+7830.03	Prospect Ave & E 151 St	182	225.0	19.0
+7832.04	W 135 St & Lenox Terrace Pl	422	527.0	19.9
+7835.10	St Ann's Ave & Westchester Ave	170	236.0	28.0
+7837.30	St Nicholas Ave & W 134 St	637	844.0	24.5
+7840.05	Courtlandt Ave & E 149 St	439	539.0	18.6
+7840.11	E 147 St & Bergen Ave	286	327.0	12.6
+7842.16	Amsterdam Ave & W 131 St	363	423.0	14.2
+7844.05	Barry St & Tiffany St	81	108.0	25.2
+7845.06	Grand Concourse & E 144 St	536	643.0	16.6
+7849.10	Longwood Ave & Southern Blvd	224	238.0	5.9
+7851.04	5 Ave & W 139 St	314	417.0	24.7
+7853.01	Westchester Ave & Jackson Ave	393	476.0	17.5
+7855.03	Adam Clayton Powell Blvd & W 138 St	845	1089.0	22.4
+7858.02	Bergen Ave & E 152 St	345	418.0	17.5
+7860.08	Convent Ave & W 135 St	579	626.0	7.5
+7863.03	E 149 St & Morris Ave	438	583.0	24.9
+7865.09	Broadway & W 131 St	476	682.0	30.2
+7867.04	Southern Blvd & Tiffany St	132	186.0	29.1
+7868.05	Gerard Ave & E 146 St	491	554.0	11.4
+7870.02	Prospect Ave & Longwood Ave	89	129.0	31.2
+7872.03	Lenox Ave & W 140 St	625	774.0	19.3
+7876.07	Frederick Douglass Blvd & W 139 St	449	584.0	23.1
+7879.01	Melrose Ave & E 150 St	934	1056.0	11.5
+7881.09	Old Broadway & W 133 St	155	222.0	30.1
+7883.06	Lafayette Ave & Hunts Point Ave	152	198.0	23.3
+7884.04	E 149 St & Park Ave	537	633.0	15.1
+7886.02	12 Ave & W 125 St	499	948.0	47.4
+7891.06	Westchester Ave & E 156 St	138	190.0	27.2
+7893.05	Adam Clayton Powell Blvd & W 141 St	503	588.0	14.4
+7896.11	E 156 St & Brook Ave	353	454.0	22.2
+7898.03	St Nicholas Ave & W 137 St	389	596.0	34.7
+7901.04	Morris Ave & E 153 St	251	343.0	26.7
+7903.02	Broadway & W 133 St	446	677.0	34.1
+7905.05	Garrison Ave & Manida St	100	124.0	19.2
+7909.07	Westchester Ave & Longwood Ave	340	399.0	14.8
+7910.01	Lenox Ave & W 144 St	331	480.0	31.1
+7910.10	Lenox Ave & W 146 St	250	294.0	15.1
+7913.15	Cauldwell Ave & E 158 St	298	361.0	17.5
+7915.11	Edgecombe Ave & W 141 St	546	716.0	23.8
+7918.12	Melrose Ave & E 154 St	180	207.0	12.8
+7920.05	Amsterdam Ave & W 136 St	501	662.0	24.4
+7925.04	W 133 St & 12 Ave	119	238.0	50.1
+7927.08	E 163 St & Tiffany St	175	199.0	12.1
+7931.05	E 160 St & Tinton Ave	132	154.0	14.5
+7932.10	W 144 St & Adam Clayton Powell Blvd	385	482.0	20.2
+7935.07	Brook Ave & E 157 St	267	310.0	13.9
+7937.15	St Nicholas Terrace & Convent Ave	542	602.0	10.0
+7940.02	E 155 St & Courtlandt Ave	136	177.0	23.2
+7940.04	E 156 St & Courtlandt Ave	146	188.0	22.1
+7942.07	Broadway & W 138 St	515	653.0	21.1
+7942.21	Riverside Dr & W 138 St	386	708.0	45.5
+7945.03	Walton Ave & E 151 St	419	505.0	17.0
+7945.07	Walton Ave & E 153 St	114	148.0	22.9
+7948.10	Intervale Ave & Westchester Ave	130	172.0	24.3
+7952.02	Cauldwell Ave & E 161 St	267	386.0	30.8
+7954.12	Frederick Douglass Blvd & W 145 St	640	838.0	23.6
+7957.11	E 158 St & Melrose Ave	228	275.0	17.1
+7959.18	Hamilton Pl & W 140 St	425	527.0	19.4
+7962.01	Concourse Village West & E 156 St	194	296.0	34.5
+7966.02	E 165 St & Fox St	152	213.0	28.7
+7967.04	River Ave & E 151 St	532	705.0	24.6
+7970.05	E 163 St & Union Ave	262	323.0	18.9
+7971.07	W 147 St & Adam Clayton Powell Blvd	452	532.0	15.0
+7974.01	3 Ave & E 163 St	258	283.0	8.8
+7976.08	Edgecombe Ave & W 145 St	816	941.0	13.3
+7979.17	E 161 St & Park Ave	274	355.0	22.8
+7981.16	Broadway & W 142 St	388	447.0	13.3
+7981.27	W 140 St & Riverside Dr	141	192.0	26.7
+7983.02	Longfellow Ave & Aldus St	94	113.0	16.6
+7983.04	Longfellow Ave & E 165 St	52	105.0	50.7
+7984.04	Grand Concourse & E 156 St	276	360.0	23.4
+7987.14	Rogers Pl & E 165 St	102	140.0	27.2
+7991.01	Tinton Ave & E 165 St	267	320.0	16.7
+7992.04	Bradhurst Ave & W 148 St	397	466.0	14.8
+7995.04	Washington Ave & E 163 St	434	543.0	20.0
+7997.08	W 145 St & Amsterdam Ave	496	673.0	26.3
+8000.02	Concourse Village East & E 158 St	491	591.0	17.0
+8004.03	Westchester Ave & Southern Blvd	460	623.0	26.1
+8005.03	E 157 St & River Ave	190	334.0	43.2
+8005.08	River Ave & E 153 St	159	226.0	29.6
+8008.03	Prospect Ave & E 167 St	200	265.0	24.5
+8009.05	Adam Clayton Powell Blvd & W 151 St	280	428.0	34.6
+8012.04	3 Ave & Franklin Ave	264	324.0	18.5
+8013.07	St Nicholas Ave & W 150 St	376	478.0	21.3
+8016.07	Park Ave & E 162 St	227	282.0	19.4
+8018.04	Riverside Dr & W 145 St	403	600.0	32.8
+8018.09	W 146 St & Broadway	560	740.0	24.3
+8020.01	Home St & Westchester Ave	236	324.0	27.1
+8021.11	Grand Concourse & E 161 St	603	811.0	25.6
+8025.01	E 153 St & E 157 St	165	309.0	46.6
+8029.28	Macombs Pl & W 152 St	444	576.0	22.9
+8033.09	W 148 St & Amsterdam Ave	421	504.0	16.4
+8036.05	Morris Ave & E 163 St	579	660.0	12.3
+8040.03	E 167 St & Bryant Ave	98	131.0	25.4
+8041.07	E 161 St & River Ave	810	1137.0	28.7
+8044.09	Intervale Ave & Kelly St	90	114.0	21.4
+8048.01	E 167 St & Franklin Ave	168	163.0	-3.1
+8048.04	Boston Rd & E 167 St	269	319.0	15.7
+8049.05	Edgecombe Ave & W 150 St	81	147.0	45.0
+8049.10	Convent Ave & W 151 St	217	282.0	23.0
+8052.01	Webster Ave & E 166 St	100	157.0	36.1
+8052.02	E 165 St & Clay Ave	199	235.0	15.4
+8054.04	Riverside Dr & W 148 St	228	322.0	29.2
+8057.02	Grand Concourse & E 164 St	341	445.0	23.3
+8060.01	Freeman St & Southern Blvd	237	296.0	19.9
+8061.01	Jerome Ave & Anderson Ave	130	144.0	9.6
+8064.03	Union Ave & E 169 St	152	188.0	19.2
+8065.13	W 155 St & Frederick Douglass Blvd	229	310.0	26.1
+8068.01	Washington Ave & E 167 St	300	365.0	17.7
+8069.01	Amsterdam Ave & W 152 St	373	452.0	17.5
+8072.06	Sherman Ave & E 166 St	303	367.0	17.4
+8077.07	Gerard Ave & E 164 St	131	167.0	21.4
+8080.01	Freeman St & Reverend James A Polite Ave	96	104.0	7.4
+8081.01	Jerome Ave & Ogden Ave	157	175.0	10.4
+8084.03	Fulton Ave & E 168 St	117	153.0	23.6
+8085.05	St Nicholas Ave & W 155 St	284	334.0	15.0
+8085.09	St Nicholas Ave & W 157 St	180	224.0	19.6
+8085.13	Harlem River Dr & W 155 St	164	225.0	27.1
+8088.01	E 167 St & Clay Ave	277	303.0	8.6
+8089.05	Broadway & W 153 St	298	386.0	22.9
+8092.06	Grand Concourse & E 166 St	345	390.0	11.4
+8095.06	Hoe Ave & Jennings St	107	126.0	15.0
+8096.02	Jerome Ave & E 164 St	108	165.0	34.4
+8096.03	Anderson Ave & W 164 St	207	217.0	4.5
+8100.01	Frederick Douglass Blvd & Harlem River Dr	120	172.0	30.4
+8103.05	3 Ave & E 169 St	381	405.0	6.0
+8104.10	Amsterdam Ave & W 156 St	233	273.0	14.5
+8107.10	Morris Ave & McClellan St	254	295.0	13.8
+8108.02	Riverside Dr & W 153 St	174	311.0	44.0
+8110.04	Boone Ave & E 172 St	196	249.0	21.3
+8111.04	Gerard Ave & E 165 St	101	115.0	12.3
+8111.07	River Ave & McClellan St	265	359.0	26.2
+8114.02	Louis Nine Blvd & Intervale Ave	206	233.0	11.7
+8115.01	Ogden Ave & W 164 St	144	196.0	26.4
+8118.02	Franklin Ave & E 169 St	284	318.0	10.6
+8119.05	W 159 St & Edgecombe Ave	124	171.0	27.5
+8122.04	E 169 St & Webster Ave	228	309.0	26.3
+8123.06	Broadway & W 157 St	524	679.0	22.8
+8126.07	Grand Concourse & E 167 St	570	687.0	17.0
+8129.02	Southern Blvd & E 172 St	176	201.0	12.3
+8130.02	E 165 St & Jerome Ave	137	180.0	24.0
+8133.08	Boston Rd & Prospect Ave	361	448.0	19.5
+8137.06	3 Ave & E 170 St	272	306.0	11.1
+8138.07	W 160 St & St Nicholas Ave	288	386.0	25.4
+8141.05	College Ave & E 169 St	195	236.0	17.4
+8142.03	Riverside Dr E & W 155 St	219	280.0	21.9
+8144.09	E 174 St & Longfellow Ave	214	265.0	19.2
+8145.03	Gerard Ave & McClellan St	200	252.0	20.5
+8149.09	Ogden Ave & W 165 St	288	354.0	18.6
+8152.03	Fulton Ave & St Paul's Pl	275	345.0	20.3
+8153.10	W 163 St & Edgecombe Ave	69	126.0	45.1
+8156.01	E 170 St & Clay Ave	202	264.0	23.6
+8156.03	E 170 St & Webster Ave	427	504.0	15.3
+8157.06	Broadway & W 160 St	312	416.0	25.1
+8160.03	Sheridan Ave & E 168 St	214	269.0	20.6
+8163.05	Southern Blvd & E 174 St	366	414.0	11.6
+8167.02	Wilkins Ave & Crotona Park E	193	309.0	37.6
+8171.06	E 171 St & 3 Ave	242	308.0	21.5
+8172.07	Amsterdam Ave & W 162 St	306	421.0	27.3
+8175.06	College Ave & E 170 St	119	112.0	-6.7
+8176.01	W 160 St & Riverside Dr	122	198.0	38.4
+8179.03	Walton Ave & E 168 St	293	355.0	17.4
+8182.02	Crotona Park East & E 173 St	75	105.0	28.2
+8183.02	University Ave & W 168 St	128	146.0	12.5
+8183.08	Nelson Ave & 167 St	200	276.0	27.6
+8186.01	Fulton Ave & E 172 St	198	273.0	27.4
+8187.04	Edgecombe Ave & W 167 St	141	213.0	33.9
+8190.03	E 171 St & Webster Ave	176	232.0	24.2
+8191.01	Broadway & W 165 St	312	412.0	24.3
+8194.06	Grand Concourse & E 171 St	217	242.0	10.5
+8194.07	E 170 St & Sheridan Ave	215	289.0	25.6
+8196.02	Southern Blvd & E 175 St	94	117.0	19.8
+8198.05	Shakespeare Ave & W 169 St	356	441.0	19.2
+8205.05	3 Ave & E 172 St	212	245.0	13.5
+8206.17	Amsterdam Ave & W 167 St	279	357.0	21.8
+8209.01	Morris Ave & E 171 St	101	119.0	14.9
+8210.01	W 163 St & Riverside Dr	94	155.0	39.2
+8212.01	Boston Rd & West Farms Rd	200	304.0	34.1
+8213.01	Plaza Dr & W 170 St	720	804.0	10.4
+8218.04	Ogden Ave & Merriam Ave	159	225.0	29.3
+8225.05	Clay Ave & Claremont Pkwy	109	150.0	27.3
+8226.05	W 165 St & Fort Washington Ave	191	282.0	32.4
+8226.06	Broadway & W 168 St	243	289.0	15.9
+8226.07	W 168 St & Ft Washington Ave	581	696.0	16.5
+8229.04	Sheridan Ave & E 172 St	142	175.0	19.0
+8236.01	Crotona Park North & Prospect Ave	69	103.0	33.0
+8241.07	3 Ave & E 174 St	111	135.0	17.9
+8242.04	Amsterdam Ave & W 172 St	218	318.0	31.4
+8245.03	Mount Eden Pkwy & Eastburn Ave	132	126.0	-5.1
+8248.05	Boston Rd & E 178 St	317	401.0	20.9
+8249.10	Walton Ave & E 171 St	298	410.0	27.3
+8252.03	Crotona Pkwy & Elsmere Pl	124	176.0	29.4
+8254.01	W 170 St & University Ave	240	294.0	18.4
+8257.03	Crotona Ave & Crotona Park N	113	193.0	41.5
+8262.07	W 171 St & St Nicholas Ave	417	539.0	22.6
+8265.09	Grand Concourse & E Mount Eden Ave	293	366.0	20.0
+8268.08	E 179 St & Daly Ave	120	154.0	22.1
+8269.01	Goble Pl & Macombs Rd	192	247.0	22.2
+8272.08	E 176 St & Clinton Ave	75	121.0	38.0
+8278.05	Amsterdam Ave & W 175 St	204	268.0	23.8
+8281.06	Clay Ave & E 173 St	157	181.0	13.1
+8284.01	Bronx Park S & Bryant Ave	88	134.0	34.3
+8285.09	E 174 St & Walton Ave	93	114.0	18.6
+8285.11	Featherbed Ln & Jerome Ave	87	110.0	21.0
+8288.11	E 179 St & Southern Blvd	188	218.0	13.7
+8290.01	Nelson Ave & W 172 St	202	292.0	30.7
+8293.12	Arthur Ave & E Tremont Ave	415	508.0	18.3
+8299.03	Wadsworth Ave & W 175 St	382	449.0	15.0
+8303.06	Grand Concourse & E 175 St	119	162.0	26.4
+8306.03	Vyse Ave & E 181 St	103	115.0	10.5
+8315.03	3 Ave & E Tremont Ave	303	319.0	4.9
+8316.02	Audubon Ave & W 179 St	201	281.0	28.5
+8319.01	Anthony Ave & E 175 St	127	137.0	7.0
+8320.01	Fort Washington Ave & W 173 St	250	350.0	28.7
+8323.05	Townsend Ave & E 175 St	118	133.0	11.4
+8325.08	Southern Blvd & E 180 St	140	187.0	25.3
+8325.12	Crotona Pkwy & Bronx Park S	101	150.0	32.8
+8327.15	Featherbed Ln & Nelson Ave	118	143.0	17.5
+8330.05	Crotona Ave & E 179 St	167	224.0	25.4
+8335.02	Park Ave & E Tremont Ave	198	225.0	12.1
+8336.02	Wadsworth Ave & W 179 St	563	788.0	28.5
+8340.01	Grand Concourse & E 176 St	215	223.0	3.6
+8344.04	Macombs Rd & W 175 St	133	155.0	14.4
+8344.09	University Ave & Macombs Rd	170	186.0	8.4
+8346.06	E 180 St & Prospect Ave	161	173.0	7.0
+8348.02	Popham Ave & W 174 St	250	290.0	13.7
+8351.06	E 178 St & Monterey Ave	104	124.0	16.4
+8353.02	Amsterdam Ave & W 180 St	119	160.0	25.7
+8353.09	Amsterdam Ave & W 183 St	156	209.0	25.4
+8356.02	E Tremont Ave & E 176 St	121	165.0	26.8
+8356.04	Anthony Ave & E Tremont Ave	162	226.0	28.2
+8358.03	W 180 St & Ft Washington Ave	429	622.0	31.0
+8358.10	Cabrini Blvd & W 177 St	80	133.0	39.9
+8362.02	Walton Ave & E 176 St	150	205.0	26.9
+8362.09	Jerome Ave & W 177 St	87	108.0	19.2
+8366.06	W 176 St & Montgomery Ave	117	154.0	24.2
+8366.07	University Ave & Brandt Pl	113	144.0	21.8
+8369.08	Hughes Ave & Oak Tree Pl	102	116.0	11.8
+8374.02	Park Ave & E 179 St	108	157.0	31.0
+8379.06	Echo Pl & Grand Concourse	433	467.0	7.3
+8381.04	W 181 St & Riverside Dr	192	379.0	49.4
+8384.03	W Tremont Ave & Grand Ave	128	160.0	19.9
+8384.04	University Ave & Morton Pl	76	121.0	37.0
+8387.03	Crotona Ave & E 183 St	131	183.0	28.6
+8392.02	E 180 St & Monterey Ave	129	185.0	30.2
+8394.15	Amsterdam Ave & W 186 St	112	146.0	23.0
+8397.02	E Burnside Ave & Ryer Ave	266	307.0	13.3
+8399.06	Fort Washington Ave & W 183 St	271	372.0	27.2
+8407.03	W Tremont Ave & Montgomery Ave	125	157.0	20.6
+8410.10	E 182 St & Belmont Ave	134	143.0	6.1
+8415.01	E 181 St & Bathgate Ave	120	149.0	19.4
+8416.07	Broadway & W 185 St	284	372.0	23.7
+8416.10	W 186 St & St Nicholas Ave	199	255.0	22.0
+8427.05	Southern Blvd & E 187 St	138	183.0	24.7
+8428.04	W Tremont Ave & Matthewson Rd	154	202.0	23.7
+8428.05	Sedgwick Ave & W Tremont Ave	173	232.0	25.5
+8430.03	Arthur Ave & E 183 St	160	184.0	13.0
+8432.11	Amsterdam Ave & W 189 St	114	178.0	35.8
+8435.04	Valentine Ave & E 181 St	159	186.0	14.4
+8441.01	Morris Ave & E Burnside Ave	207	251.0	17.5
+8441.05	Davidson Ave & W Burnside Ave	172	244.0	29.6
+8447.07	Crescent Ave & Belmont Ave	145	176.0	17.8
+8453.14	W 190 St & St Nicholas Ave	155	191.0	18.7
+8456.05	Grand Concourse & E 181 St	148	212.0	30.1
+8458.03	Pinehurst Ave & W 187 St	269	381.0	29.4
+8462.09	University Ave & W Burnside Ave	240	222.0	-8.1
+8465.01	Sedgwick Ave & W Burnside Ave	98	142.0	31.0
+8467.03	E 184 St & 3 Ave	198	252.0	21.4
+8469.05	Audubon Ave & W 192 St	126	196.0	35.7
+8472.06	Valentine Ave & E 183 St	93	117.0	20.7
+8472.08	Webster Ave & Ford St	113	145.0	22.3
+8474.02	W 190 St & Broadway	149	221.0	32.5
+8483.02	Andrews Ave S & W 179 St	105	123.0	14.7
+8485.01	E 188 St & Hughes Ave	172	197.0	12.6
+8489.06	E 187 St & 3 Ave	87	119.0	26.7
+8491.07	Audubon Ave & Fort George Ave	87	108.0	19.4
+8494.01	E 182 St & Morris Ave	171	258.0	33.8
+8494.07	E 182 St & Grand Concourse	130	175.0	25.7
+8496.01	Fort Washington Ave & W 190 St	133	202.0	34.0
+8500.01	Grand Ave & W 181 St	128	208.0	38.5
+8502.04	Crotona Ave & E Fordham Rd	153	223.0	31.4
+8505.08	E 189 St & Bathgate Ave	107	144.0	25.5
+8510.02	Tiebout Ave & E 184 St	162	229.0	29.4
+8511.08	Broadway & W 192 St	179	281.0	36.2
+8514.05	Walton Ave & E 183 St	155	174.0	10.8
+8520.01	Andrew Ave N & Hall of Fame Tce	102	136.0	25.0
+8526.03	3 Ave & E 189 St	270	320.0	15.6
+8528.05	Nagle Ave & Ellwood St	159	209.0	23.8
+8531.05	Grand Concourse & E 184 St	201	256.0	21.5
+8532.03	Margaret Corbin Plz & Ft Washington Ave	141	306.0	54.0
+8535.01	Buchanan Pl & Grand Ave	114	165.0	31.1
+8541.04	E 191 St & Bathgate Ave	127	141.0	10.0
+8546.06	Tiebout Ave & E Fordham Rd	362	438.0	17.4
+8547.04	Broadway & Ellwood St	146	217.0	32.8
+8550.01	Jerome Ave & W 184 St	71	112.0	36.5
+8555.05	Loring Pl North & W 183 St	144	159.0	9.2
+8563.06	Nagle Ave & Thayer St	251	301.0	16.5
+8566.05	E 188 St & Creston Ave	408	494.0	17.4
+8571.02	Grand Ave & W Fordham Rd	122	151.0	19.4
+8579.03	W 204 St & Nagle Ave	57	107.0	46.7
+8579.05	Academy St & Nagle Ave	84	125.0	32.9
+8582.09	E Fordham Rd & Webster Ave	424	537.0	21.1
+8582.10	Bainbridge Ave & E 193 St	86	100.0	14.0
+8583.02	Sherman Ave & Thayer St	114	175.0	34.8
+8586.09	Jerome Ave & W Fordham Rd	376	472.0	20.4
+8590.01	W Fordham Rd & Loring Pl N	151	198.0	23.9
+8601.04	Grand Concourse & E 192 St	106	163.0	34.9
+8605.06	Aqueduct Ave & W 190 St	62	122.0	49.3
+8613.09	10 Ave & W 207 St	193	262.0	26.2
+8615.01	Bainbridge Ave & E 196 St	125	143.0	12.4
+8616.06	Riverside Dr & Broadway	277	450.0	38.4
+8619.02	Jerome Ave & W 193 St	207	265.0	21.9
+8624.01	Webb Ave & W 190 St	88	114.0	22.6
+8632.07	W 204 St & Vermilyea Ave	171	220.0	22.3
+8635.08	Grand Concourse & E 196 St	93	163.0	42.9
+8636.04	Dyckman St & Henshaw St	78	120.0	34.8
+8639.01	W 192 St & University Ave	120	165.0	27.4
+8646.02	Botanical Sq & Webster Ave	135	201.0	33.0
+8649.03	Bainbridge Ave & E 198 St	75	109.0	31.1
+8650.11	Seaman Ave & Beak St	164	223.0	26.5
+8653.09	Jerome Ave & W 195 St	236	303.0	22.1
+8655.02	Dyckman St & Staff St	87	268.0	67.5
+8665.02	Seaman Ave & Isham St	87	193.0	54.9
+8665.09	Isham St & Broadway	234	350.0	33.1
+8667.01	Grand Concourse & E 197 St	78	106.0	26.1
+8672.05	Eames Pl & Claflin Ave	71	119.0	40.5
+8679.03	10 Ave & W 215 St	108	136.0	20.9
+8682.06	Bainbridge Ave & Bedford Park Blvd	69	107.0	35.6
+8692.04	Sedgwick Ave & W 195 St	161	201.0	19.8
+8699.01	Marion Ave & Mosholu Pkwy	133	177.0	25.0
+8703.05	Grand Concourse & E 199 St	87	137.0	36.4
+8707.01	Goulden Ave & W 197 St	123	176.0	30.3
+8707.04	Strong St & University Ave	111	141.0	21.5
+8711.02	W 225 St & Exterior St	203	258.0	21.2
+8715.06	W 218 St & Broadway	111	164.0	32.3
+8717.07	E 201 St & Briggs Ave	91	132.0	31.2
+8720.02	Jerome Ave & E 198 St	61	115.0	46.9
+8732.04	W 218 St & Indian Rd	97	174.0	44.3
+8734.02	Jerome Ave & Bedford Park Blvd E	238	323.0	26.2
+8734.04	Grand Concourse & E 203 St	105	121.0	13.2
+8738.01	Goulden Ave & Bedford Park Blvd	93	133.0	30.3
+8745.01	Marble Hill Ave & W 225 St	166	200.0	17.1
+8748.02	E Mosholu Pkwy & E 204 St	75	109.0	31.3
+8752.01	Bedford Park Blvd & Paul Ave	129	177.0	27.1
+8756.03	Claflin Ave & Reservoir Ave	88	100.0	12.4
+8756.07	Sedgwick Ave & W 231 St	142	177.0	19.7
+8766.03	Grand Concourse & E 205 St	123	144.0	14.4
+8778.01	E Mosholu Pkwy & Van Cortlandt Ave E	76	118.0	35.6
+8782.01	Paul Ave & W 205 St	170	224.0	24.1
+8786.01	Giles Pl & Fort Independence St	104	130.0	20.3
+8790.08	Verveelen Pl & Broadway	141	193.0	26.9
+8795.01	Jerome Ave & E Mosholu Pkwy S	373	528.0	29.4
+8795.03	Grand Concourse & E Mosholu Pkwy S	72	122.0	40.9
+8799.01	Goulden Ave & W 205 St	233	255.0	8.7
+8806.01	W 230 St & Marble Hill Ave	146	223.0	34.6
+8811.01	Paul Ave & Mosholu Pkwy	119	129.0	7.6
+8815.01	Sedgwick Ave & Giles Pl	102	133.0	23.4
+8828.02	Sedgwick Ave & Hillman Ave	128	148.0	13.6
+8835.05	Irwin Ave & W 232 St	91	127.0	28.1
+8849.03	Broadway & W 234 St	76	109.0	30.4
+8879.02	Broadway & Van Cortlandt Park S	128	239.0	46.5
+8879.03	Broadway & W 238 St	125	241.0	48.1
+8897.05	W 238 St & Tibbett Ave	69	111.0	37.7
+SYS016	Morgan Bike Mechanics	127	145.0	12.3
+SYS038	Morgan Loading Docks	108	103.0	-4.8

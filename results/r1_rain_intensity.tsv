@@ -1,0 +1,7 @@
+cond	hours	actual_trips	expected_trips	pct_change
+hot	233	2182126	2299902.0	-5.1
+rain_heavy	15	37162	123238.0	-69.8
+rain_light	423	1131954	2444307.0	-53.7
+rain_moderate	75	123591	411002.0	-69.9
+rain_unmeasured	114	595687	783317.0	-24.0
+snow	77	109860	210163.0	-47.7

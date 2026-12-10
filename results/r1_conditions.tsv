@@ -1,0 +1,6 @@
+cond_group	hours	actual_trips	expected_trips	actual_per_hour	expected_per_hour	pct_change
+after_rain	1398	6677613	7644174.0	4776.5	5467.9	-12.6
+hot	233	2182126	2299902.0	9365.3	9870.8	-5.1
+normal	6031	33215721	3.3215721E7	5507.5	5507.5	0.0
+rain	627	1888394	3761864.0	3011.8	5999.8	-49.8
+snow	77	109860	210163.0	1426.8	2729.4	-47.7
