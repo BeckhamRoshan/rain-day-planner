@@ -1,0 +1,59 @@
+RAIN CHECK: FULL SPEECH (read aloud; about 890 words, roughly 5 minutes 50 seconds)
+Lines in [square brackets] are delivery cues, not to be read aloud.
+
+Slide 1: Title
+Good afternoon, everyone. I'm Beckham, and my project is Rain Check: when it rains in New York, what happens to Citi Bike, and how long do riders take to come back?
+
+Slide 2: Abstract
+I took every Citi Bike trip from 2025, about 45.7 million after cleaning, and matched 98.1 percent of them to the Central Park weather for their hour. All large-scale data processing ran on the NYU Dataproc cluster: MapReduce for cleaning, Hive for the analysis. In three numbers: rain cuts trips roughly in half, demand takes about nine hours to recover, and over the year that is about 2.8 million trips that never happened.
+
+Slide 3: Motivation
+Who would use this? Mainly operations teams whose trucks move bikes between stations. Those trucks are scheduled hours ahead, but rain changes demand within an hour, so a dispatcher needs to know how many riders will disappear, where, and when they return.
+
+Slide 4: Goodness
+[Slow down here: stress the 70 percent reduction in error.]
+Why trust the numbers? Rain in January is not comparable to rain in July, so each hour is compared only with normal hours of the same month, hour of day and day type; there are 6,031 of them. The percentage change is actual trips divided by expected trips, minus one, multiplied by a hundred, and normal hours return exactly zero as a check. On the right, a model tested on August, a month it never saw, cuts the mean absolute error in rain-affected hours from about 2,900 to under 900 trips per hour. That is a reduction of about 70 percent.
+
+Slide 5: Data Sources
+Two public sources: Citi Bike's monthly trip files, 53 files and 8.3 gigabytes for 2025, and NOAA's hourly weather reports for the Central Park station, about 11,400 rows.
+
+Slide 6: Data Samples
+These are real rows from HDFS. The weather data is the messier one: 124 columns, standard time all year, and mixed report types.
+
+Slide 7: Design Diagram
+Both datasets go into HDFS, then four MapReduce jobs profile and clean them. The Citi Bike job drops trips under one minute, over 24 hours or without a start station, keeping 99.93 percent. The NOAA job shifts the clock for daylight saving, keeps one report per hour, and derives rain and snow flags. Hive then joins the cleaned trip data with the corresponding hourly weather data.
+
+Slide 8: Code Challenge
+[Slow down here: stress that zero-trip station hours are counted.]
+The hardest problem was subtle: a station only has a row for an hour if someone took a bike, so averaging rows skips the empty hours and overstates demand. Instead, I calculate the baseline rate in each cell by dividing normal-hour trips by the number of normal hours. I then multiply this rate by the hours of each weather condition to calculate the expected trips. A Hive window function also gives every hour its time since the last rain.
+
+Slide 9: Result 1
+[Point at the right chart: rain intensity against trip reduction.]
+First result. In rain hours, trips fall 49.8 percent below expected; snow is almost the same at 47.7. Heat above 29 degrees costs only about five percent, and the twelve dry hours after rain are still 13 percent down. Intensity matters: drizzle costs about a quarter of trips, light rain 54 percent, and moderate or heavy rain about 70.
+
+Slide 10: Result 1, continued
+Who stays home? Casual riders drop 60 percent, members 48. Members may be less sensitive because many of them use the bikes for commuting. E-bikes hold up better than classic bikes, possibly because they require less effort. The most weather-sensitive trip is a casual rider on a classic bike, down 66 percent.
+
+Slide 11: Result 2
+[Key finding: pause after 'nine hours'. The effect lasts long after the rain stops.]
+The second result is the Rain Recovery Gap: how far below expected demand still is in each dry hour after rain ends. One hour after, trips are 31 percent short. The gap stays under five percent only from hour nine: eight hours for members, eleven for casual riders. Timing matters. After morning rain, demand is back in about six hours; after afternoon rain, it is still five percent short twelve hours later, so the evening is largely lost.
+
+Slide 12: Result 3
+[Point at the map: leisure versus residential stations.]
+The third result is about where. Darker dots mean a bigger drop. The median station loses 48 percent. Leisure stations on the water, on Governors Island, Roosevelt Island and at Astoria Park, lose 77 to 89 percent and recover slowest. Residential stations in the Bronx and central Brooklyn lose under 30 percent, and some residential stations in the Bronx recover within three hours.
+
+Slide 13: Rain Day Planner
+[Stress that the findings become a practical tool.]
+To make this usable, I built a Rain Day Planner. A dispatcher enters a forecast and gets hourly expected trips, trips lost, the recovery time, and which stations to skip or restock first. When checked against a historical storm on 13 August, it was off by about a thousand trips an hour, where a normal-day estimate was off by over five thousand. This check uses data the planner had already seen, unlike the held-out August test on the Goodness slide.
+
+Slide 14: Obstacles
+Three obstacles. NOAA reports in standard time, so about seven thousand timestamps had to be shifted for daylight saving. Rain amounts are missing for most of the autumn, so rain is detected from weather codes. And the shared cluster did not allow new Hive databases.
+
+Slide 15: Summary
+So what should an operator do? Skip leisure stations while it rains, restock commuter stations right after, and plan for a quiet evening after afternoon rain. The limits: this is correlation, there is one weather station, and trips only show rides that happened.
+
+Slide 16: Acknowledgements and References
+Thanks to NYU HPC for the cluster, and to Citi Bike and NOAA for their data.
+
+Slide 17: Thank you
+Thank you. I'm happy to take questions.
